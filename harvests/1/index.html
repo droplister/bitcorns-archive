@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer data-domain="bitcorns.com" src="https://plausible.io/js/plausible.js"></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="c889Tbf1Oqf12jScMatQjWkORRv62ksuFrCdYTJV">
+
+    <!-- Title Tags -->
+    <title>Bitcorn Harvest #1 &ndash; Bitcorn Crops</title>
+    <meta name="description" content="">
+
+    <!-- Stylesheets -->
+    <link href="/favicon.ico" rel="icon">
+    <link href="/css/app.css" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="/js/app.js" defer></script>
+
+    <!--
+     /$$       /$$   /$$                                            
+    | $$      |__/  | $$                                            
+    | $$$$$$$  /$$ /$$$$$$    /$$$$$$$  /$$$$$$   /$$$$$$  /$$$$$$$ 
+    | $$__  $$| $$|_  $$_/   /$$_____/ /$$__  $$ /$$__  $$| $$__  $$
+    | $$  \ $$| $$  | $$    | $$      | $$  \ $$| $$  \__/| $$  \ $$
+    | $$  | $$| $$  | $$ /$$| $$      | $$  | $$| $$      | $$  | $$
+    | $$$$$$$/| $$  |  $$$$/|  $$$$$$$|  $$$$$$/| $$      | $$  | $$
+    |_______/ |__/   \___/   \_______/ \______/ |__/      |__/  |__/
+    -->
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="collapse bg-dark" id="navbarHeader">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-8 py-4">
+                            <h4 class="text-white">Bitcorn Crops</h4>
+                            <p class="text-muted">Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate BITCORN. BITCORN cannot be bought, rather, it gets harvested by bitcoin addresses ("farms") proportionate to their share of 100 CROPS. Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</p>
+                        </div>
+                        <div class="col-sm-4 py-4 d-none d-sm-inline">
+                            <h4 class="text-white">Contact</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="https://t.me/bitcorns" class="text-white" target="_blank">Telegram</a></li>
+                                <li><a href="https://twitter.com/bitcorncrops" class="text-white" target="_blank">Twitter</a></li>
+                                <li><a href="/cdn-cgi/l/email-protection#1e7c776a7d716c707d6c716e6d5e79737f7772307d7173" class="text-white">E-mail</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark navbar-expand bg-dark">
+                <div class="container-fluid d-flex justify-content-between">
+                    <a href="https://bitcorns.com" class="navbar-brand">
+                        &#x1f33d; <span class="d-none d-lg-inline">Bitcorn</span>
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/farms">Farms</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/coops">Coops</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/harvests">Harvests</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/rules">Rules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/cards">Cards</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/tokens">Tokens</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="almanac_dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
+                                <div class="dropdown-menu" aria-labelledby="almanac_dropdown">
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/coops">Coops</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/tokens">Tokens</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/harvests">Harvests</a>
+                                    <a class="dropdown-item" href="/achievements">Achievements</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/rules">Game Rules</a>
+                                    <a class="dropdown-item" href="/cards/create">Submit Card</a>
+                                    <a class="dropdown-item" href="https://medium.com/@BitcornCrops" target="_blank">Bitcorn Blog</a>
+                                    <a class="dropdown-item" href="https://shop.bitcorns.com" target="_blank">Memorabilia</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <form action="/farms" method="GET" class="form-inline my-2 my-lg-0 d-none d-md-inline">
+                        <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search" aria-label="Search">
+                    </form>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="alert alert-success mb-0 border-0 rounded-0" role="alert">
+            <div class="text-center">
+                <i aria-hidden="true" class="fa fa-info-circle"></i> Counterparty NFTs are now available on <a href="/opensea" target="_blank">OpenSea.io</a> thanks to <a href="https://circuitsofvalue.com/?ref=bitcorns" target="_blank">Emblem Vaults</a>.
+            </div>
+        </div>
+        <main role="main">
+            <div class="container">
+    <a href="/forecast" class="btn btn-outline-success float-right mt-3">
+    <i class="fa fa-line-chart"></i> <span class="d-none d-sm-inline">Forecast</span>
+</a>
+<a href="/harvests" class="btn btn-outline-success d-none d-md-inline float-right mt-3 mr-3">
+    &#x1f33d; Harvests
+</a>
+<h1 class="display-4 my-5">
+    Bitcorn Harvest #1
+</h1>    <div class="card mb-5">
+    <div class="row">
+        <div class="col-sm-4 col-md-3">
+            <img loading="lazy" src="/images/harvests/spring.jpg" alt="Bitcorn Harvest #1" width="100%" />
+        </div>
+        <div class="col-sm-8 col-md-9">
+            <div class="harvest-body">
+                <h5 class="card-title">
+                    Apr 1, 2018
+                </h5>
+                <p>The first harvest ever! Welcome to Bitcorn, enjoy your stay...</p>
+                <table class="table mb-0">
+                    <thead>
+                        <tr>      
+                            <th scope="col" class="d-none d-md-block border-bottom-0">Harvested</th>
+                            <th scope="col" class="border-bottom-0">Bitcorn</th>
+                            <th scope="col" class="border-bottom-0">Farms</th>
+                            <th scope="col" class="border-bottom-0">Coops</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                                                            <td class="d-none d-md-block">
+                                    <a href="https://xchain.io/tx/8c709d090961c0a91f72ef3cc9a45452f894be63a6f2e3caa6c7b9a65dd56bb7" target="_blank">
+                                        2018-04-01
+                                    </a>
+                                </td>
+                                                        <td>2,625,000</td>
+                            <td>103</td>
+                            <td>7</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>    <h2 class="display-4 my-5">
+    Noteworthy
+</h2>
+<div class="row">
+    <div class="col-12 col-sm-6 mb-5">
+        <div class="card">
+    <div class="card-header">
+        Top Farm
+    </div>
+    <a href="/farms/1BTqJzuYn8SvmbgXrJr4g8QP7hypBDeYsN">
+        <img loading="lazy" src="/storage/farms/lbwje5yiuzG2ZSsDeGaTlXxlB0noQ2OG9WA3ck8b.jpeg" alt="The Slaughterhouse" class="w-100 border-bottom">
+    </a>
+    <div class="card-body">
+        <a href="/farms/1BTqJzuYn8SvmbgXrJr4g8QP7hypBDeYsN" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/farms/1BTqJzuYn8SvmbgXrJr4g8QP7hypBDeYsN">
+                The Slaughterhouse
+            </a>
+        </h4>
+        <p class="card-text">
+            Harvested: 293,763 BITCORN
+        </p>
+    </div>
+</div>    </div>
+    <div class="col-12 col-sm-6 mb-5">
+        <div class="card">
+    <div class="card-header">
+        Top Coop
+    </div>
+    <a href="/coops/panic-at-the-disco">
+        <img loading="lazy" src="/images/default/coops/5.jpg" alt="Panic At The Disco" class="w-100 border-bottom">
+    </a>
+    <div class="card-body">
+        <a href="/coops/panic-at-the-disco" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/coops/panic-at-the-disco">
+                Panic At The Disco
+            </a>
+        </h4>
+        <p class="card-text">
+            Harvested: 1,056,167 BITCORN
+        </p>
+    </div>
+</div>    </div>
+</div>
+<h2 class="display-4 mb-5">
+    Top Coops
+</h2>
+<div class="card">
+    <div class="card-header">
+        Bitcorn Coops
+        <span class="badge badge-dark">
+            7
+        </span>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-bordered mb-0">
+            <thead>
+                <tr>      
+                    <th scope="col" style="width: 40px">#</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Farms</th>
+                    <th scope="col">Harvest</th>
+                </tr>
+            </thead>
+            <tbody>
+                                    <tr>
+                        <th>1.</th>
+                        <td><a href="/coops/panic-at-the-disco">Panic At The Disco</a></td>
+                        <td>12</td>
+                        <td>1,056,167</td>
+                    </tr>
+                                    <tr>
+                        <th>2.</th>
+                        <td><a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a></td>
+                        <td>16</td>
+                        <td>504,549</td>
+                    </tr>
+                                    <tr>
+                        <th>3.</th>
+                        <td><a href="/coops/corn-tang-clan">CORN TANG CLAN</a></td>
+                        <td>19</td>
+                        <td>302,481</td>
+                    </tr>
+                                    <tr>
+                        <th>4.</th>
+                        <td><a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a></td>
+                        <td>9</td>
+                        <td>9,458</td>
+                    </tr>
+                                    <tr>
+                        <th>5.</th>
+                        <td><a href="/coops/permaculture-operatives">Permaculture Operatives</a></td>
+                        <td>1</td>
+                        <td>3,689</td>
+                    </tr>
+                                    <tr>
+                        <th>6.</th>
+                        <td><a href="/coops/bitcorners-anonymous">Bitcorners Anonymous</a></td>
+                        <td>2</td>
+                        <td>2,444</td>
+                    </tr>
+                                    <tr>
+                        <th>7.</th>
+                        <td><a href="/coops/c-gulag">C-GULAG</a></td>
+                        <td>1</td>
+                        <td>52</td>
+                    </tr>
+                            </tbody>
+        </table>
+    </div>
+</div>
+<h2 class="display-4 my-5">
+    Top Farms
+</h2>
+<div class="card">
+    <div class="card-header">
+        Bitcorn Farms
+        <span class="badge badge-dark">
+            103
+        </span>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-bordered mb-0">
+            <thead>
+                <tr>      
+                    <th scope="col" style="width: 40px">#</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Coop</th>
+                    <th scope="col">Harvest</th>
+                </tr>
+            </thead>
+            <tbody>
+                                    <tr>
+                        <th>
+                            1.
+                        </th>
+                        <td>
+                            <a href="/farms/1BTqJzuYn8SvmbgXrJr4g8QP7hypBDeYsN">The Slaughterhouse</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            293,763
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            2.
+                        </th>
+                        <td>
+                            <a href="/farms/1PiqzzvoR3UqQKxv6zSiW7SRuSgFbNXX7U">Best Korea Farm</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            287,437
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            3.
+                        </th>
+                        <td>
+                            <a href="/farms/1NRETbZeDmivrfmXLr85PSmMoSH7LHXNDS">Good Hombres</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            246,190
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            4.
+                        </th>
+                        <td>
+                            <a href="/farms/1AtV7Qo3FrdZvrgRxHRx397UpcGQtcHpEJ">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            231,087
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            5.
+                        </th>
+                        <td>
+                            <a href="/farms/1E7jTopwbtXVpJQsiV92ksU6u49aZSREuY">TheCoinFarm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            204,736
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            6.
+                        </th>
+                        <td>
+                            <a href="/farms/1KvVNENHPdF576U8KCwLHErRPBnFxSpYgj">MOONBRUNCH</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            143,750
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            7.
+                        </th>
+                        <td>
+                            <a href="/farms/19QWXpMXeLkoEKEJv2xo9rn8wkPCyxACSX">Genesis Farm</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            130,420
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            8.
+                        </th>
+                        <td>
+                            <a href="/farms/15FPgnpZuNyZLVLsyB6UdFicsVvWFJXNve">Despacito Dairy Farms</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            105,005
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            9.
+                        </th>
+                        <td>
+                            <a href="/farms/1MK3GTiXsTP1DbMzhmQxr7x3Pm35ZSYuHL">TRUE CORN</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            94,138
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            10.
+                        </th>
+                        <td>
+                            <a href="/farms/16FafZ8xqZv8eAoffX9D5pfmS47YqFwYez">El Palacio del Bit-maiz</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            73,632
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            11.
+                        </th>
+                        <td>
+                            <a href="/farms/1B3fma7D1uNk8Z7Z6ZF3ExoNTiVmX6uYkZ">Bitcorn Farm #98</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            60,473
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            12.
+                        </th>
+                        <td>
+                            <a href="/farms/1BfbEGGtu5hvFBdTuYPtgVMvHboZHtdJ7Y">Night Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            60,401
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            13.
+                        </th>
+                        <td>
+                            <a href="/farms/15UAKRVYBvnBCKGDFEAecWoteXvhiP4eLc">Pepecash Valley Fresh</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            58,983
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            14.
+                        </th>
+                        <td>
+                            <a href="/farms/13rjKP6poyBMyXBXy1pwu8ynDWycKu51KV">Sick Grainz Plantation</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            53,812
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            15.
+                        </th>
+                        <td>
+                            <a href="/farms/165RSk13jh4hTaJCYj93GFS3c4nQdimRr9">CULTURE OF HONOR FARM</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            52,837
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            16.
+                        </th>
+                        <td>
+                            <a href="/farms/1DDsNLqFAPUaDthkzWumMreLsyGkKBpJ8R">Don&#039;t Panic</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            37,025
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            17.
+                        </th>
+                        <td>
+                            <a href="/farms/17RuP7WET9WGsBefk9dMABf39aT1YjGbsk">Cult of Corn</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            31,818
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            18.
+                        </th>
+                        <td>
+                            <a href="/farms/18PHGKzAcMDNVNie6kwDp2s6rkKM8RBcg2">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            30,187
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            19.
+                        </th>
+                        <td>
+                            <a href="/farms/1HuhQPBBhmT9nAeFx2r7WShMtDzz6Uw7Wp">Corn to Daddy Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            29,166
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            20.
+                        </th>
+                        <td>
+                            <a href="/farms/1BqUESJRJGn1hLohAiGDUL2xid58neWrMY">Fortinho Farm</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            28,875
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            21.
+                        </th>
+                        <td>
+                            <a href="/farms/1L8Qab7rCDWP8NoAvxNtDaac5h79fDPzNM">Lunar Harvest</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            28,691
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            22.
+                        </th>
+                        <td>
+                            <a href="/farms/18Cg4jNzYiL1pGCN5SZipn4GMDLfr5wbqb">Bitcorn Farm #58</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            26,374
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            23.
+                        </th>
+                        <td>
+                            <a href="/farms/13eJnHaD25Ti1rZ58f5ZNStxDDRyVLJ3R6">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            26,250
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            24.
+                        </th>
+                        <td>
+                            <a href="/farms/182RtMz5ieavFMtP7dEmGjmMAFzPZvhv1F">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            26,250
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            25.
+                        </th>
+                        <td>
+                            <a href="/farms/19ZJHryv9VUMrK1NXrhg93DodDs19pySGf">Watch Your Step Farm</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            26,250
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            26.
+                        </th>
+                        <td>
+                            <a href="/farms/14cvk4p4LN2Lpn4AzkjUHDr7A2tKerMhzk">Cooper Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            24,128
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            27.
+                        </th>
+                        <td>
+                            <a href="/farms/1G9FNrVAzib6zYGxpbKmYqH1PnsC2sw3hP">NO LOVE FOR CITY CROPS</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            23,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            28.
+                        </th>
+                        <td>
+                            <a href="/farms/1bbbSqqR8ikdy7aFjzxbAg36mm1hrdhE8">DJPEPE Alpha Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            21,305
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            29.
+                        </th>
+                        <td>
+                            <a href="/farms/1Q5YEVe6LRGU8XQDU2GUSATb1o64iyiJTr">Bitcorn Farm #47</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            19,425
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            30.
+                        </th>
+                        <td>
+                            <a href="/farms/1DLyyj4LonwkngVKFuj2yXMHhPAYsNyJH8">Bay Area Farms</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            18,509
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            31.
+                        </th>
+                        <td>
+                            <a href="/farms/16cYTQ2s7JZTMMfgMzhABnbNXu4uruZpJ8">Bitcorn Farm #41</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            11,424
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            32.
+                        </th>
+                        <td>
+                            <a href="/farms/1KacrYMuQW5eqLbrYUotQ1mdsVpxin6hC9">Na, field of dreams is tight</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            6,903
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            33.
+                        </th>
+                        <td>
+                            <a href="/farms/14oQsD5QyM9WxGhsqqwjHJkZmvmNP8F7w4">Cornbase</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            5,250
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            34.
+                        </th>
+                        <td>
+                            <a href="/farms/18mxQdLxcLstD6ttbHykvEoAYdu4eADtEf">Indelible Acres</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            5,250
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            35.
+                        </th>
+                        <td>
+                            <a href="/farms/1Mb5NTTZxDNo1ccASBdX7AP5zGD7czkoFW">SCREAMING SUN</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            5,234
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            36.
+                        </th>
+                        <td>
+                            <a href="/farms/1DCNREVNE9937VWk52RwzrydGNSUQzGcTh">Eggplant Casino</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            4,200
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            37.
+                        </th>
+                        <td>
+                            <a href="/farms/1FMaec8xYGB2qJWVGdyUEBh3vcX1q3REFg">Nickelswamp Fields</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a>
+                                                    </td>
+                        <td>
+                            3,906
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            38.
+                        </th>
+                        <td>
+                            <a href="/farms/16he7t9nE3QTZxTmMtDE5twx9cLjGaiLbk">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/permaculture-operatives">Permaculture Operatives</a>
+                                                    </td>
+                        <td>
+                            3,689
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            39.
+                        </th>
+                        <td>
+                            <a href="/farms/1CvFhfcTk4VSYxVmVySpGdB4RgA7oMfAE">Bitcorn Farm #93</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            3,648
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            40.
+                        </th>
+                        <td>
+                            <a href="/farms/13rp875jnvyQYf1An6JpzfyA7TbLfkeHQ5">Cornozaur&#039;s</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,916
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            41.
+                        </th>
+                        <td>
+                            <a href="/farms/17c1FF2xXQ2wojoSR2DXgvrKsqVVQwpCFa">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            2,887
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            42.
+                        </th>
+                        <td>
+                            <a href="/farms/18jNk2NpNNkNkfpTytA5xFLDsokEr11gfH">The Corn Hub</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            2,887
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            43.
+                        </th>
+                        <td>
+                            <a href="/farms/1PQiibCMY6cot9iJoBojgZX6QPEXf9oJyu">Corn Creek</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            44.
+                        </th>
+                        <td>
+                            <a href="/farms/1PJk5tDtT236GwDWRtg94vpxjyL2pFQKCX">Parabolic Paradise</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            45.
+                        </th>
+                        <td>
+                            <a href="/farms/1PGYYY2EYBQrP6NLr2pP2Fs2DET5uTJemE">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            46.
+                        </th>
+                        <td>
+                            <a href="/farms/1parodyTHe9y2VHk8kZNMZBNTkPTwKj3r">Highbridge Hills</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            47.
+                        </th>
+                        <td>
+                            <a href="/farms/1Nh4tPtQjHZSoYdToTF7T3xbaKrTNKM3wP">Bitcorn Farm #8</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            48.
+                        </th>
+                        <td>
+                            <a href="/farms/1N8fqMfoQcJVmdn77ZwL4C3gB9MW4h9obr">Bitcorn Farm #7</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            49.
+                        </th>
+                        <td>
+                            <a href="/farms/1Mn7Bfjj59gB7WrcK6Wt6v3UZ5FLZQmGki">Bitcorn Farm #9</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            50.
+                        </th>
+                        <td>
+                            <a href="/farms/1LrG5sVfFMkq9MadsHM1vT8ULTw8QCSpfW">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            51.
+                        </th>
+                        <td>
+                            <a href="/farms/1JJAivgw8BEtXxsRKmjvNdyA4bz9AQ7tUq">Bitcorn Farm #3</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            52.
+                        </th>
+                        <td>
+                            <a href="/farms/1GQhaWqejcGJ4GhQar7SjcCfadxvf5DNBD">Bitcorn Farm #5</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            53.
+                        </th>
+                        <td>
+                            <a href="/farms/1EZmPJ4Z9NEf4D73s6MqbuchiywnQTmkwb">Arrakis</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            54.
+                        </th>
+                        <td>
+                            <a href="/farms/1GLEGqSaGieJFdLG4Ws94jHnZqkL5Favi5">Bitcorn Farm #56</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            55.
+                        </th>
+                        <td>
+                            <a href="/farms/1EAECn7nzqMbk7FD3qa1dvbYkWj58iSV69">Don Vito Cornleone Crops</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            56.
+                        </th>
+                        <td>
+                            <a href="/farms/1DuYzjYS1BHk1axL1hFi2fdi1zm84Cw196">Bitcorn Farm #14</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            57.
+                        </th>
+                        <td>
+                            <a href="/farms/1BZpeNnaNboHV2wg4WFgcJjd5SYARvnSzn">Bitcorn Farm #22</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            58.
+                        </th>
+                        <td>
+                            <a href="/farms/1APvntFGfFE9ERZhiJh1Za5b2zhmgmZdrF">Bitcorn Farm #6</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            59.
+                        </th>
+                        <td>
+                            <a href="/farms/198G9eUjQuCn9Y21Pj4z6Cbx5JxnkoeQWL">Bitcorn Farm #4</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            60.
+                        </th>
+                        <td>
+                            <a href="/farms/186sRhi5Ux1eKGzx5vRdq1ueGGB5NKLKRr">Bitcorn Farm #17</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            61.
+                        </th>
+                        <td>
+                            <a href="/farms/16MA6PPZ4ShGDQ5EQ1TsmceVDtR82BLsEe">Zombie Cornpopalypse</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            62.
+                        </th>
+                        <td>
+                            <a href="/farms/16aZDCvD6w1x25qYNWDrXLUswEXiUU9ttr">Ant Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            63.
+                        </th>
+                        <td>
+                            <a href="/farms/14MsDSuPb6aMj9S1PNGAuYMudxft2HJaHV">Man&#039;s Cradl</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            2,625
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            64.
+                        </th>
+                        <td>
+                            <a href="/farms/1921cF1WLaYmMHQP4kzfUAtMZt38WifXHa">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/bitcorners-anonymous">Bitcorners Anonymous</a>
+                                                    </td>
+                        <td>
+                            2,297
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            65.
+                        </th>
+                        <td>
+                            <a href="/farms/1JYQKgMdaLKaJEVHy2iWydRmbPWsdPgYgL">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            2,152
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            66.
+                        </th>
+                        <td>
+                            <a href="/farms/18ELNHd1LwpRFnKi8YtjbDqCXwhzzd5eEn">Tehrani Farms</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            1,612
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            67.
+                        </th>
+                        <td>
+                            <a href="/farms/1AAsfqALnBF3L9B2LKzVrHMBd2KSHNVkse">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            1,228
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            68.
+                        </th>
+                        <td>
+                            <a href="/farms/17TkmnxyBmtGBRgiQ4Y8Wa8HYYz6WWUtLj">Bitnakorn</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a>
+                                                    </td>
+                        <td>
+                            963
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            69.
+                        </th>
+                        <td>
+                            <a href="/farms/12y7Htv2f7esbC7DVzCg3hp23w9o3VWZet">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a>
+                                                    </td>
+                        <td>
+                            862
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            70.
+                        </th>
+                        <td>
+                            <a href="/farms/14Ptfi8Xk6MfV6y7KfGARrSm9kpLkBKniM">C.R.E.A.M.</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            819
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            71.
+                        </th>
+                        <td>
+                            <a href="/farms/1AtcSh7uxenQ6AR5xqr6agAegWRUF5N4uh">Hodlen&#039;s Cornfield</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            528
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            72.
+                        </th>
+                        <td>
+                            <a href="/farms/1Lmy7WxetaSMrCodyczDgjb6ELeJu78KiC">CryptochainerFarm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            351
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            73.
+                        </th>
+                        <td>
+                            <a href="/farms/1PJzfckhgQJU26p3oVDjrwq4NAX2P27bgX">Hyper Land</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            347
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            74.
+                        </th>
+                        <td>
+                            <a href="/farms/15e9bJfqze1rfUSUWPeoL84zyBcNHgt8gm">Bitcorn Farm #113</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            306
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            75.
+                        </th>
+                        <td>
+                            <a href="/farms/1NPuoiPwcBBczrytJco8wJ5N3ArQN75k31">Bitcorn Farm #70</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            294
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            76.
+                        </th>
+                        <td>
+                            <a href="/farms/1PynpNQCVHq734yM7pKFgJPDsaQpLrjV9h">Boris Bitcorn Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a>
+                                                    </td>
+                        <td>
+                            288
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            77.
+                        </th>
+                        <td>
+                            <a href="/farms/1DmZbnBbuyshuAcjYXuzLuGFuKAqYeZSq7">Bitcorn Farm #83</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            280
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            78.
+                        </th>
+                        <td>
+                            <a href="/farms/1JKwACNVzCP8fv3zENuLT5AUkXNdg6wuV1">Area 51</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            279
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            79.
+                        </th>
+                        <td>
+                            <a href="/farms/13rvByHU9GPdmsK1BkDMQfEEyiSCkjJBVK">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            271
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            80.
+                        </th>
+                        <td>
+                            <a href="/farms/1P4yK2bk2N6Gf5vbyv3qwsnuFQZzeadnU6">Bitcorn Farm #84</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>
+                            264
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            81.
+                        </th>
+                        <td>
+                            <a href="/farms/1Dq9vMg4oUwEFqFeYRb7bDABCwJWwsECbz">Bitcorn Farm #81</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            82.
+                        </th>
+                        <td>
+                            <a href="/farms/1PxmMGy7nnQMRxp7H3ZZSZTpoxF1b9dLz1">Dragon Ball Super Crops</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            83.
+                        </th>
+                        <td>
+                            <a href="/farms/12p8ixu38vrV1U3f7iH4YT9TarYoedQgxm">Bitcorn Farm #79</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            84.
+                        </th>
+                        <td>
+                            <a href="/farms/1Kux3AYecoH3BmoB6apJ71Gq8Gw1hpCUxL">Bitcorn Farm #88</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            85.
+                        </th>
+                        <td>
+                            <a href="/farms/1FM5X7hjSvghEuDXnEaqceum4Ui6eZtYpy">Salty Sustainable CMO Farming</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            86.
+                        </th>
+                        <td>
+                            <a href="/farms/1FGWiXundjQi6LMNwoRCbMP29ECXSFD68A">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            87.
+                        </th>
+                        <td>
+                            <a href="/farms/1MAepDHLhTnQDrP8uLfGeVJqMgnver2ECK">Cornito</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            88.
+                        </th>
+                        <td>
+                            <a href="/farms/1BCnTBygUNT26cjeotfCTxiAqEpvHuYofP">Bitcorn Farm #78</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            89.
+                        </th>
+                        <td>
+                            <a href="/farms/1Antb61c676WcqYKM9CqSCeiJ1Hiri5KYq">ちょっと待って</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            90.
+                        </th>
+                        <td>
+                            <a href="/farms/17cKFGddWkr6HFBivNF5p4qYFQSHEqgnYt">Bitcorn Farm #100</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            91.
+                        </th>
+                        <td>
+                            <a href="/farms/16hR1mayYyHwyN2Q6RrZ5SnBwkXQMcCW3M">Bitcorn Farm #87</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            92.
+                        </th>
+                        <td>
+                            <a href="/farms/16d41qaxJ84YwYzmi6hK2cYLMTaXxWn6St">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            93.
+                        </th>
+                        <td>
+                            <a href="/farms/12ypDVQMmK3rzeQbzUxhB4RPGT9xCiQM2Z">Chungking Mansions Agri-Lab</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>
+                            262
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            94.
+                        </th>
+                        <td>
+                            <a href="/farms/172nmZbxDR6erc5PqNqV28fnMj7g6besru">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            173
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            95.
+                        </th>
+                        <td>
+                            <a href="/farms/1FQy8t92DtnArxMk297WhBpZRqx2iqtqxY">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/bitcorners-anonymous">Bitcorners Anonymous</a>
+                                                    </td>
+                        <td>
+                            147
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            96.
+                        </th>
+                        <td>
+                            <a href="/farms/1CwrfjbepjDEdSvkgwtjpggK4QWJshLoKf">NO CROPPER</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            84
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            97.
+                        </th>
+                        <td>
+                            <a href="/farms/1JP8iewjQ4zP9gubAWEgFurTLbT5Q1xwJs">North Locker</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/c-gulag">C-GULAG</a>
+                                                    </td>
+                        <td>
+                            52
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            98.
+                        </th>
+                        <td>
+                            <a href="/farms/1sLGvxHWrbp1RdysdTFHUZKe9iCif95Mt">Kamakura Korn</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>
+                            29
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            99.
+                        </th>
+                        <td>
+                            <a href="/farms/14N7MdAy3yb2FmGodrrruysuadDdtRkH6S">Cornucopia</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/3sisters-farms-conservation">3Sisters: Farms &amp; Conservation</a>
+                                                    </td>
+                        <td>
+                            28
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            100.
+                        </th>
+                        <td>
+                            <a href="/farms/12hEM8wXnqWThNYms7AE9NVyTq1gYfyGry">Korntucky</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            26
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            101.
+                        </th>
+                        <td>
+                            <a href="/farms/143rPpJqk7531UQMDpPsCusfB4R53Uwo9u">Crops Sercles</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            26
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            102.
+                        </th>
+                        <td>
+                            <a href="/farms/1CHMZNU8umsJwG2ZzJApACwobSrWeSZSAj">Bitcorn Farm #114</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            26
+                                                    </td>
+                    </tr>
+                                    <tr>
+                        <th>
+                            103.
+                        </th>
+                        <td>
+                            <a href="/farms/1BitcornCropsMuseumAddressy149ZDr">Bitcorn Crops Museum</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            1
+                                                    </td>
+                    </tr>
+                            </tbody>
+        </table>
+    </div>
+</div>
+</div>
+        </main>
+        <footer class="text-muted">
+            <div class="container">
+                <p class="float-right d-none d-sm-inline">
+                    <a href="https://plausible.io/bitcorns.com" target="_blank">Analytics</a>
+                </p>
+                <p>
+                    <a href="/cdn-cgi/l/email-protection#43212a37202c312d20312c333003242e222a2f6d202c2e" class="mr-3">Contact</a>
+                    <a href="https://github.com/droplister/bitcorns.com" target="_blank" class="mr-3">Github</a>
+                    <a href="/privacy" class="mr-3">Privacy</a>
+                    <a href="/terms" class="mr-3">Terms</a>
+                    <a href="/api">API</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0c983479dfe841b7aa0943e3e52eb617","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!--ARCHIVE-NOTICE-->
+<div id="arch-bnr" style="position:fixed;top:0;left:0;right:0;z-index:99998;background:#1c1c1c;color:#ffd75e;text-align:center;padding:9px 14px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.3;box-shadow:0 1px 6px rgba(0,0,0,.3)">
+&#128230; <b>Archived snapshot</b> of bitcorns.com (June 2026). The game has been retired &mdash; you can browse, but interactive actions are disabled. <a href="/" style="color:#ffd75e">home</a>
+</div>
+<div id="arch-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.65)">
+  <div style="background:#fff;color:#222;max-width:400px;margin:18vh auto;padding:26px 24px;border-radius:12px;font-family:system-ui,sans-serif;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.4)">
+    <div style="font-size:34px">&#128230;</div>
+    <h3 style="margin:.4em 0">This is an archive</h3>
+    <p style="margin:.4em 0 1.2em;color:#555">bitcorns.com has been archived. This action isn&rsquo;t available &mdash; the live game has been retired. Feel free to keep browsing the snapshot.</p>
+    <button onclick="document.getElementById('arch-modal').style.display='none'" style="background:#1c1c1c;color:#ffd75e;border:0;padding:10px 22px;border-radius:8px;font-size:14px;cursor:pointer">Got it</button>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.body.style.marginTop=(parseInt(getComputedStyle(document.body).marginTop)||0)+44+'px';
+  function notice(e){e.preventDefault();e.stopPropagation();document.getElementById('arch-modal').style.display='block';return false;}
+  document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',notice,true);});
+  // disable obvious action buttons that aren't links
+  document.querySelectorAll('button[type=submit],input[type=submit]').forEach(function(b){b.addEventListener('click',notice,true);});
+});
+</script>
+
+</body>
+</html>

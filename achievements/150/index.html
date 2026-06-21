@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer data-domain="bitcorns.com" src="https://plausible.io/js/plausible.js"></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="nbrSpXFq6VOUf8h63vEJOKDimJU5w52ZRPlJ8Ip7">
+
+    <!-- Title Tags -->
+    <title>Hey Big Sender &ndash; Bitcorn Crops</title>
+    <meta name="description" content="">
+
+    <!-- Stylesheets -->
+    <link href="/favicon.ico" rel="icon">
+    <link href="/css/app.css" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="/js/app.js" defer></script>
+
+    <!--
+     /$$       /$$   /$$                                            
+    | $$      |__/  | $$                                            
+    | $$$$$$$  /$$ /$$$$$$    /$$$$$$$  /$$$$$$   /$$$$$$  /$$$$$$$ 
+    | $$__  $$| $$|_  $$_/   /$$_____/ /$$__  $$ /$$__  $$| $$__  $$
+    | $$  \ $$| $$  | $$    | $$      | $$  \ $$| $$  \__/| $$  \ $$
+    | $$  | $$| $$  | $$ /$$| $$      | $$  | $$| $$      | $$  | $$
+    | $$$$$$$/| $$  |  $$$$/|  $$$$$$$|  $$$$$$/| $$      | $$  | $$
+    |_______/ |__/   \___/   \_______/ \______/ |__/      |__/  |__/
+    -->
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="collapse bg-dark" id="navbarHeader">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-8 py-4">
+                            <h4 class="text-white">Bitcorn Crops</h4>
+                            <p class="text-muted">Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate BITCORN. BITCORN cannot be bought, rather, it gets harvested by bitcoin addresses ("farms") proportionate to their share of 100 CROPS. Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</p>
+                        </div>
+                        <div class="col-sm-4 py-4 d-none d-sm-inline">
+                            <h4 class="text-white">Contact</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="https://t.me/bitcorns" class="text-white" target="_blank">Telegram</a></li>
+                                <li><a href="https://twitter.com/bitcorncrops" class="text-white" target="_blank">Twitter</a></li>
+                                <li><a href="/cdn-cgi/l/email-protection#d2b0bba6b1bda0bcb1a0bda2a192b5bfb3bbbefcb1bdbf" class="text-white">E-mail</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark navbar-expand bg-dark">
+                <div class="container-fluid d-flex justify-content-between">
+                    <a href="https://bitcorns.com" class="navbar-brand">
+                        &#x1f33d; <span class="d-none d-lg-inline">Bitcorn</span>
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/farms">Farms</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/coops">Coops</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/harvests">Harvests</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/rules">Rules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/cards">Cards</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/tokens">Tokens</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="almanac_dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
+                                <div class="dropdown-menu" aria-labelledby="almanac_dropdown">
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/coops">Coops</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/tokens">Tokens</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/harvests">Harvests</a>
+                                    <a class="dropdown-item" href="/achievements">Achievements</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/rules">Game Rules</a>
+                                    <a class="dropdown-item" href="/cards/create">Submit Card</a>
+                                    <a class="dropdown-item" href="https://medium.com/@BitcornCrops" target="_blank">Bitcorn Blog</a>
+                                    <a class="dropdown-item" href="https://shop.bitcorns.com" target="_blank">Memorabilia</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <form action="/farms" method="GET" class="form-inline my-2 my-lg-0 d-none d-md-inline">
+                        <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search" aria-label="Search">
+                    </form>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="alert alert-success mb-0 border-0 rounded-0" role="alert">
+            <div class="text-center">
+                <i aria-hidden="true" class="fa fa-info-circle"></i> Counterparty NFTs are now available on <a href="/opensea" target="_blank">OpenSea.io</a> thanks to <a href="https://circuitsofvalue.com/?ref=bitcorns" target="_blank">Emblem Vaults</a>.
+            </div>
+        </div>
+        <main role="main">
+            <div class="container">
+    <a href="/achievements" Class="btn btn-primary float-right mt-3">
+    &laquo; Back
+</a>
+<h1 class="display-4 mt-5">
+    Hey Big Sender
+</h1>
+<p>Sent 10,000 BITCORN.</p>    <div class="row mt-5">
+    <div class="col">
+        <div class="card">
+            <div class="card-header">
+                <ul class="nav nav-tabs card-header-tabs" id="achievementsTab" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="unlocked-tab" data-toggle="tab" href="#unlocked" role="tab" aria-controls="unlocked" aria-selected="true">      
+                            Unlocked <span class="badge badge-dark">53</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="locked-tab" data-toggle="tab" href="#locked" role="tab" aria-controls="locked" aria-selected="true">
+                            Locked <span class="badge badge-dark">68</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="card-body">
+                <div class="tab-content" id="achievementsTabContent">
+                    <div class="tab-pane fade show active" id="unlocked" role="tabpanel" aria-labelledby="unlocked-tab">
+                        <div class="table-responsive">
+    <table class="table mb-0 text-left" style="overflow-y: auto;white-space: nowrap;">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Points</th>
+                <th scope="col">Achieved</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        <a href="/farms/1E7jTopwbtXVpJQsiV92ksU6u49aZSREuY">TheCoinFarm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 01, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14cvk4p4LN2Lpn4AzkjUHDr7A2tKerMhzk">Cooper Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 01, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/19QWXpMXeLkoEKEJv2xo9rn8wkPCyxACSX">Genesis Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 01, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1MK3GTiXsTP1DbMzhmQxr7x3Pm35ZSYuHL">TRUE CORN</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 01, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/165RSk13jh4hTaJCYj93GFS3c4nQdimRr9">CULTURE OF HONOR FARM</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 01, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/18PHGKzAcMDNVNie6kwDp2s6rkKM8RBcg2">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 01, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/15UAKRVYBvnBCKGDFEAecWoteXvhiP4eLc">Pepecash Valley Fresh</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 02, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DLyyj4LonwkngVKFuj2yXMHhPAYsNyJH8">Bay Area Farms</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 17, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1G9FNrVAzib6zYGxpbKmYqH1PnsC2sw3hP">NO LOVE FOR CITY CROPS</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 19, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/12LVy8RW3ahjy39G2Tdfm6YZUnveWKQg7t">Bitcorn Farm #1</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 29, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1KvVNENHPdF576U8KCwLHErRPBnFxSpYgj">MOONBRUNCH</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>May 07, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BfbEGGtu5hvFBdTuYPtgVMvHboZHtdJ7Y">Night Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>May 07, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/18mxQdLxcLstD6ttbHykvEoAYdu4eADtEf">Indelible Acres</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>May 07, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/17TkmnxyBmtGBRgiQ4Y8Wa8HYYz6WWUtLj">Bitnakorn</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jun 01, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1KacrYMuQW5eqLbrYUotQ1mdsVpxin6hC9">Na, field of dreams is tight</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jul 01, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1parodyTHe9y2VHk8kZNMZBNTkPTwKj3r">Highbridge Hills</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jul 09, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16aZDCvD6w1x25qYNWDrXLUswEXiUU9ttr">Ant Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Aug 17, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DCNREVNE9937VWk52RwzrydGNSUQzGcTh">Eggplant Casino</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Sep 09, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16FafZ8xqZv8eAoffX9D5pfmS47YqFwYez">El Palacio del Bit-maiz</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Sep 09, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1H5XFFX1EUS38DSZRxqEK2hPzMJKcuoFzW">Corn Islands</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Sep 21, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BcCB8AarTdo3KYBokLawMzUE7LPdAZB1p">ล้าน นา</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Sep 28, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BTqJzuYn8SvmbgXrJr4g8QP7hypBDeYsN">The Slaughterhouse</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 08, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1JWW2TLJ5zSM1qG29NM7hs6bEMezcx8E9z">Yorktown Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 12, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1MerchXqHzpYfnWFz1s174KvyWNBcHMU7Z">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 18, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DMCrvh4NbkToZi9xmssQoEaFcNk33CC51">Pepecash Valley Clubhouse</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 20, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/12P8RoMuiKWfHrYYn3N3CJ6T7FNmxJNxL5">Matterkorn</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 21, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1FGWiXundjQi6LMNwoRCbMP29ECXSFD68A">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 27, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1NgxRzJGQ85GPfnaXfqUmNWtnL8BRcYxD2">National Peoples Commune</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Dec 02, 2018</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1GVQsZLLYhAFjd4m8RS1ojEJye6qw3S7D1">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 01, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1bbbSqqR8ikdy7aFjzxbAg36mm1hrdhE8">DJPEPE Alpha Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 01, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Bj4GsNDt1Y3TVGhEP1LiBCYLR76okh7SX">Prayer Farm TBD</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 03, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1JuFTYrA8dkyBvor2puWqTtjM1YW1hp9Xc">Detroit Farm ?</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 06, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1GFZqourRrmG3nPy2DF7tj7NKu6Xybvwcb">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/12y7Htv2f7esbC7DVzCg3hp23w9o3VWZet">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 28, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Hnej9fu2mAaM6EPVewLgsJKs9c6JYSFfP">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 31, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1JYQKgMdaLKaJEVHy2iWydRmbPWsdPgYgL">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Feb 03, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1AtV7Qo3FrdZvrgRxHRx397UpcGQtcHpEJ">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Feb 05, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1NRETbZeDmivrfmXLr85PSmMoSH7LHXNDS">Good Hombres</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Feb 06, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1FuskSbqVzeXnDabNqp1uhNfMNAyBS84jo">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Feb 10, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1HifizxKf1S6dhB7B4P5SSiYHWQS2NdRUy">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Mar 04, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1691c3ZYSNmJc3PJGnkex5fnFdsw34LH57">Farm Titicaca</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Mar 04, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/15naLUUTLZPtUc6bVHfWMWeuqVBNPUA28C">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Mar 16, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Ph11drSBRhuMkhD9gBiCB1QXRqsf4R9Qb">Discornatopia</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jul 01, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16gr5Qi5BVjJNcr68uAeuYZA6d4PToCK29">Bitcorn Farm #458</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jul 14, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/19ZJHryv9VUMrK1NXrhg93DodDs19pySGf">Watch Your Step Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jul 15, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16t6KRdcgvi6T82ve8yuWxMf7NpDwVpuZE">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Dec 12, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/17Xw41Zg2zxNV5DcCPQ28TdSVaAwk1SpdA">FrogVision</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>May 12, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BH9sBVQ645gx2D3pfkc95SSvvEXpFhw2N">The shelter</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>May 18, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Q5G53t1nPBBVkAQTcNesaLtA7tb1DqGnc">Yubicorn &quot;art&quot; Farm - LOOT ME!</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jun 18, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DustQHDBHf8BjYNnDm14BYGwztoAQFQu2">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Aug 03, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1AAsfqALnBF3L9B2LKzVrHMBd2KSHNVkse">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Sep 29, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1PCbvKRNii3qQC9HeUHvj3okDnYMH3d7vN">Bitcorn Battle</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Mar 17, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14N7MdAy3yb2FmGodrrruysuadDdtRkH6S">Cornucopia</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Mar 22, 2021</td>
+                                    </tr>
+                    </tbody>
+    </table>
+</div>                    </div>
+                    <div class="tab-pane fade" id="locked" role="tabpanel" aria-labelledby="locked-tab">
+                        <div class="table-responsive">
+    <table class="table mb-0 text-left" style="overflow-y: auto;white-space: nowrap;">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Points</th>
+                <th scope="col">Progress</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        <a href="/farms/1HtoSWS3QQqBqJRuK4VAhYKgGoyuoQhGwY">BitCrunchy&#039;s Farm</a>
+                    </td>
+                    <td>9,002</td>
+                                            <td>90%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1AG9wCNT9a4LHmeeJv8mMrxzrt4XETLs24">Goldweed farm</a>
+                    </td>
+                    <td>9,000</td>
+                                            <td>90%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1PBwfanoU3TeyZSxHPWv2ui3uArq5WNbem">NO CROPPER</a>
+                    </td>
+                    <td>9,000</td>
+                                            <td>90%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1EAECn7nzqMbk7FD3qa1dvbYkWj58iSV69">Don Vito Cornleone Crops</a>
+                    </td>
+                    <td>8,096</td>
+                                            <td>81%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1B84n4wLgtjtEcVuNGUtXAvUaKvBujMg1R">Bitcorn Farm #370</a>
+                    </td>
+                    <td>8,000</td>
+                                            <td>80%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1947dMpHUj62tYBmVv7eb8mKrs78Bb6kZo">Panic at the Institute of Art</a>
+                    </td>
+                    <td>7,001</td>
+                                            <td>70%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/15FPgnpZuNyZLVLsyB6UdFicsVvWFJXNve">Despacito Dairy Farms</a>
+                    </td>
+                    <td>6,200</td>
+                                            <td>62%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1LfeYhkuz29wmcnUcLgUcN6b6XhDZc3qky">Kesha&#039;s Rainbow Farm</a>
+                    </td>
+                    <td>5,000</td>
+                                            <td>50%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/188gkL7ZYcsoGShuv7VTFtZaG5RUcxcwhQ">Corntopolis</a>
+                    </td>
+                    <td>4,500</td>
+                                            <td>45%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1sLGvxHWrbp1RdysdTFHUZKe9iCif95Mt">Kamakura Korn</a>
+                    </td>
+                    <td>4,193</td>
+                                            <td>42%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14oQsD5QyM9WxGhsqqwjHJkZmvmNP8F7w4">Cornbase</a>
+                    </td>
+                    <td>4,100</td>
+                                            <td>41%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/17hxupddtL5z3RusNNgUUmK1EQiCXUhe6z">DefinitelyNotFarm</a>
+                    </td>
+                    <td>4,000</td>
+                                            <td>40%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16hR1mayYyHwyN2Q6RrZ5SnBwkXQMcCW3M">Bitcorn Farm #87</a>
+                    </td>
+                    <td>4,000</td>
+                                            <td>40%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1HuhQPBBhmT9nAeFx2r7WShMtDzz6Uw7Wp">Corn to Daddy Farm</a>
+                    </td>
+                    <td>4,000</td>
+                                            <td>40%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/13rvByHU9GPdmsK1BkDMQfEEyiSCkjJBVK">NO CROPPER</a>
+                    </td>
+                    <td>4,000</td>
+                                            <td>40%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1KkCdYo3qhm7w4RHhf8x5PcHtKdy46gkah">One For All Farm</a>
+                    </td>
+                    <td>3,500</td>
+                                            <td>35%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1FMaec8xYGB2qJWVGdyUEBh3vcX1q3REFg">Nickelswamp Fields</a>
+                    </td>
+                    <td>3,000</td>
+                                            <td>30%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/15kdrhaUtFHwdNgcMvcWihYTKJZpAPz8N6">Mexican Street Corn</a>
+                    </td>
+                    <td>2,754</td>
+                                            <td>28%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14MsDSuPb6aMj9S1PNGAuYMudxft2HJaHV">Man&#039;s Cradl</a>
+                    </td>
+                    <td>2,750</td>
+                                            <td>28%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/18rQPd8jtavSossgLz6HgU3jUatFd1BAJw">NO CROPPER</a>
+                    </td>
+                    <td>2,635</td>
+                                            <td>26%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1LrG5sVfFMkq9MadsHM1vT8ULTw8QCSpfW">NO CROPPER</a>
+                    </td>
+                    <td>2,625</td>
+                                            <td>26%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/198G9eUjQuCn9Y21Pj4z6Cbx5JxnkoeQWL">Bitcorn Farm #4</a>
+                    </td>
+                    <td>2,625</td>
+                                            <td>26%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/175SqKu9i3N7iPmXLisUAHEsXAKQnaF5cb">JB&#039;s Bouncy Melon Farm</a>
+                    </td>
+                    <td>2,600</td>
+                                            <td>26%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BkZSxWHSYdc5NYGtKrpEyX3VF1UtZnKWk">NO CROPPER</a>
+                    </td>
+                    <td>2,500</td>
+                                            <td>25%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Jf6UGah2MWHobotGXmCiB4zbFrZ4QBLnv">Taky 3rd Farm</a>
+                    </td>
+                    <td>2,100</td>
+                                            <td>21%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1UB21DiYj5bHKrMDjhgC1sbEmg6eVhyur">NO CROPPER</a>
+                    </td>
+                    <td>2,000</td>
+                                            <td>20%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1KfPvuQ32dECVtAUYpHAafx1kF3HcG4TqS">Robit Corndavi</a>
+                    </td>
+                    <td>2,000</td>
+                                            <td>20%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1He3PSaeW2CDnco8W8BKygfwM25MEwBLg1">CORN MAIZEUM</a>
+                    </td>
+                    <td>2,000</td>
+                                            <td>20%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1NZy2TZyEiG1GGRs5ZDQLntC9FQup6uaQB">SWINGO-Farm</a>
+                    </td>
+                    <td>2,000</td>
+                                            <td>20%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1FZZ7aQTVh4yE4GddvVt6Ykh1ejmYEMZwz">OneFUZZDaLIEN</a>
+                    </td>
+                    <td>1,757</td>
+                                            <td>18%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Hjxiv4qQn6d2BY5ZWXuKVeyJjTVH5iMoN">Bitcorn Farm #293</a>
+                    </td>
+                    <td>1,722</td>
+                                            <td>17%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1AtcSh7uxenQ6AR5xqr6agAegWRUF5N4uh">Hodlen&#039;s Cornfield</a>
+                    </td>
+                    <td>1,584</td>
+                                            <td>16%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1AoAkpQo7p2jSAW5raa3MbUtXqvFq3SRvU">Saint Laurent Farm</a>
+                    </td>
+                    <td>1,500</td>
+                                            <td>15%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14LNadsDrQRDdjMhFaMniSeLdh3oRbAZpD">NO CROPPER</a>
+                    </td>
+                    <td>1,312</td>
+                                            <td>13%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/18jNk2NpNNkNkfpTytA5xFLDsokEr11gfH">The Corn Hub</a>
+                    </td>
+                    <td>1,250</td>
+                                            <td>13%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1921cF1WLaYmMHQP4kzfUAtMZt38WifXHa">NO CROPPER</a>
+                    </td>
+                    <td>1,003</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1LnSAjUyrnPTGfGnCp2LaQaJD5vRh3SK9Q">BB Farm</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16xG9NoSKAbMhbAgnwhMv2iDx8RY9cf87X">Taky Farm</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1CU87uWpHhW7XFJty4J1h27Gorvu8zSiXt">NO CROPPER</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/12qSfmkkXZfFuExxT6SDFFzGdkNsrFArog">NO CROPPER</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Q2Vgxpvx6L9nf9evy2FHjAZWKG2J3TuaQ">AJM HAPPY FARM OHANABATAKE HQ</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14Ptfi8Xk6MfV6y7KfGARrSm9kpLkBKniM">C.R.E.A.M.</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DbYVtTqZ9trg1vNS5ntjpptHwVpdSTJvM">Anarc(orn)hy Syndicate Anarres</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/183gUAzuvaMUCFv9DtcUQ2oDgT5JtHdBux">Nonotacorn de ...</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/13XrJxzCwTTcnN789dU4qvThkz1azV2bMC">Bitcorn Farm #487</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1AKEuLtnq73BNQjHxU2BVoV4NQSEDDUATj">玉蜀黍の応援</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16o9Bgrc7VXkwDP56k8dAVcidVySyrtvQE">NO CROPPER</a>
+                    </td>
+                    <td>785</td>
+                                            <td>8%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DDsNLqFAPUaDthkzWumMreLsyGkKBpJ8R">Don&#039;t Panic</a>
+                    </td>
+                    <td>500</td>
+                                            <td>5%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1PynpNQCVHq734yM7pKFgJPDsaQpLrjV9h">Boris Bitcorn Farm</a>
+                    </td>
+                    <td>448</td>
+                                            <td>4%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Q4d52feNvDGrhkn7nTJQn7XxGq64hUqfv">French Corn ??</a>
+                    </td>
+                    <td>410</td>
+                                            <td>4%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DG4frQi1RcYXVgSAiysCHFWPqL3mcYo3E">CORN, ?!</a>
+                    </td>
+                    <td>410</td>
+                                            <td>4%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16d41qaxJ84YwYzmi6hK2cYLMTaXxWn6St">NO CROPPER</a>
+                    </td>
+                    <td>262</td>
+                                            <td>3%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Antb61c676WcqYKM9CqSCeiJ1Hiri5KYq">ちょっと待って</a>
+                    </td>
+                    <td>200</td>
+                                            <td>2%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1P4w2HUiZjErds8RSHUc2swre2gwwNS8oV">NO CROPPER</a>
+                    </td>
+                    <td>191</td>
+                                            <td>2%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/172nmZbxDR6erc5PqNqV28fnMj7g6besru">NO CROPPER</a>
+                    </td>
+                    <td>173</td>
+                                            <td>2%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1HUJu43ZrmxEvXT6DiVCnkmzTaQ1Xv121p">NO CROPPER</a>
+                    </td>
+                    <td>157</td>
+                                            <td>2%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Fuo2EEZUfXqCrPruwzTefHNPJeT9fze3i">NO CROPPER</a>
+                    </td>
+                    <td>152</td>
+                                            <td>2%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1PpCZWJxx7rB1eDGYSp32r55MaLYhccYA">NO CROPPER</a>
+                    </td>
+                    <td>104</td>
+                                            <td>1%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1H9V45bzujcbWiRqZKayWNXgkBaDcQRJif">NO CROPPER</a>
+                    </td>
+                    <td>104</td>
+                                            <td>1%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/12pcJiKoSjA19q41BReQs5xiAwz8wVGZaS">Odessa Farms</a>
+                    </td>
+                    <td>100</td>
+                                            <td>1%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1FH2HYhTKmTRkDTEXqRnWwwCfqrBHTRwFu">Seattle Farms</a>
+                    </td>
+                    <td>100</td>
+                                            <td>1%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1CwrfjbepjDEdSvkgwtjpggK4QWJshLoKf">NO CROPPER</a>
+                    </td>
+                    <td>84</td>
+                                            <td>1%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1efqJ232w6FFvfvnPdmtNRFn4idNz3Frz">gigabrain AI farm</a>
+                    </td>
+                    <td>79</td>
+                                            <td>1%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1M2KunR9SYuFL9MgJ5sXhDjFDp6CpmqBzQ">Free Republic of Tibet</a>
+                    </td>
+                    <td>78</td>
+                                            <td>1%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1A6rb44oTmexZsS2vN1NmhqTEXK9q6x1FM">NO CROPPER</a>
+                    </td>
+                    <td>52</td>
+                                            <td>1%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/12XTGhSUfBjJgUcSz6uEqjHZAPvcdjncyF">NO CROPPER</a>
+                    </td>
+                    <td>26</td>
+                                            <td>0%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1JnY6Ftf221xJnkqQbPXjWKhuByP7LsdTA">NO CROPPER</a>
+                    </td>
+                    <td>26</td>
+                                            <td>0%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Nh4tPtQjHZSoYdToTF7T3xbaKrTNKM3wP">Bitcorn Farm #8</a>
+                    </td>
+                    <td>6</td>
+                                            <td>0%</td>
+                                    </tr>
+                    </tbody>
+    </table>
+</div>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div></div>
+        </main>
+        <footer class="text-muted">
+            <div class="container">
+                <p class="float-right d-none d-sm-inline">
+                    <a href="https://plausible.io/bitcorns.com" target="_blank">Analytics</a>
+                </p>
+                <p>
+                    <a href="/cdn-cgi/l/email-protection#65070c11060a170b06170a1516250208040c094b060a08" class="mr-3">Contact</a>
+                    <a href="https://github.com/droplister/bitcorns.com" target="_blank" class="mr-3">Github</a>
+                    <a href="/privacy" class="mr-3">Privacy</a>
+                    <a href="/terms" class="mr-3">Terms</a>
+                    <a href="/api">API</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0c983479dfe841b7aa0943e3e52eb617","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!--ARCHIVE-NOTICE-->
+<div id="arch-bnr" style="position:fixed;top:0;left:0;right:0;z-index:99998;background:#1c1c1c;color:#ffd75e;text-align:center;padding:9px 14px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.3;box-shadow:0 1px 6px rgba(0,0,0,.3)">
+&#128230; <b>Archived snapshot</b> of bitcorns.com (June 2026). The game has been retired &mdash; you can browse, but interactive actions are disabled. <a href="/" style="color:#ffd75e">home</a>
+</div>
+<div id="arch-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.65)">
+  <div style="background:#fff;color:#222;max-width:400px;margin:18vh auto;padding:26px 24px;border-radius:12px;font-family:system-ui,sans-serif;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.4)">
+    <div style="font-size:34px">&#128230;</div>
+    <h3 style="margin:.4em 0">This is an archive</h3>
+    <p style="margin:.4em 0 1.2em;color:#555">bitcorns.com has been archived. This action isn&rsquo;t available &mdash; the live game has been retired. Feel free to keep browsing the snapshot.</p>
+    <button onclick="document.getElementById('arch-modal').style.display='none'" style="background:#1c1c1c;color:#ffd75e;border:0;padding:10px 22px;border-radius:8px;font-size:14px;cursor:pointer">Got it</button>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.body.style.marginTop=(parseInt(getComputedStyle(document.body).marginTop)||0)+44+'px';
+  function notice(e){e.preventDefault();e.stopPropagation();document.getElementById('arch-modal').style.display='block';return false;}
+  document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',notice,true);});
+  // disable obvious action buttons that aren't links
+  document.querySelectorAll('button[type=submit],input[type=submit]').forEach(function(b){b.addEventListener('click',notice,true);});
+});
+</script>
+
+</body>
+</html>

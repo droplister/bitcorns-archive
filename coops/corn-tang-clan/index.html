@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer data-domain="bitcorns.com" src="https://plausible.io/js/plausible.js"></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="MQKStl86UoFwbf1oKbG1Gzh2CM6jCdWKPK0oKqgC">
+
+    <!-- Title Tags -->
+    <title>CORN TANG CLAN &ndash; Bitcorn Crops</title>
+    <meta name="description" content="">
+
+    <!-- Stylesheets -->
+    <link href="/favicon.ico" rel="icon">
+    <link href="/css/app.css" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="/js/app.js" defer></script>
+
+    <!--
+     /$$       /$$   /$$                                            
+    | $$      |__/  | $$                                            
+    | $$$$$$$  /$$ /$$$$$$    /$$$$$$$  /$$$$$$   /$$$$$$  /$$$$$$$ 
+    | $$__  $$| $$|_  $$_/   /$$_____/ /$$__  $$ /$$__  $$| $$__  $$
+    | $$  \ $$| $$  | $$    | $$      | $$  \ $$| $$  \__/| $$  \ $$
+    | $$  | $$| $$  | $$ /$$| $$      | $$  | $$| $$      | $$  | $$
+    | $$$$$$$/| $$  |  $$$$/|  $$$$$$$|  $$$$$$/| $$      | $$  | $$
+    |_______/ |__/   \___/   \_______/ \______/ |__/      |__/  |__/
+    -->
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="collapse bg-dark" id="navbarHeader">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-8 py-4">
+                            <h4 class="text-white">Bitcorn Crops</h4>
+                            <p class="text-muted">Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate BITCORN. BITCORN cannot be bought, rather, it gets harvested by bitcoin addresses ("farms") proportionate to their share of 100 CROPS. Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</p>
+                        </div>
+                        <div class="col-sm-4 py-4 d-none d-sm-inline">
+                            <h4 class="text-white">Contact</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="https://t.me/bitcorns" class="text-white" target="_blank">Telegram</a></li>
+                                <li><a href="https://twitter.com/bitcorncrops" class="text-white" target="_blank">Twitter</a></li>
+                                <li><a href="/cdn-cgi/l/email-protection#6c0e05180f031e020f1e031c1f2c0b010d0500420f0301" class="text-white">E-mail</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark navbar-expand bg-dark">
+                <div class="container-fluid d-flex justify-content-between">
+                    <a href="https://bitcorns.com" class="navbar-brand">
+                        &#x1f33d; <span class="d-none d-lg-inline">Bitcorn</span>
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/farms">Farms</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/coops">Coops</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/harvests">Harvests</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/rules">Rules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/cards">Cards</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/tokens">Tokens</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="almanac_dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
+                                <div class="dropdown-menu" aria-labelledby="almanac_dropdown">
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/coops">Coops</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/tokens">Tokens</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/harvests">Harvests</a>
+                                    <a class="dropdown-item" href="/achievements">Achievements</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/rules">Game Rules</a>
+                                    <a class="dropdown-item" href="/cards/create">Submit Card</a>
+                                    <a class="dropdown-item" href="https://medium.com/@BitcornCrops" target="_blank">Bitcorn Blog</a>
+                                    <a class="dropdown-item" href="https://shop.bitcorns.com" target="_blank">Memorabilia</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <form action="/farms" method="GET" class="form-inline my-2 my-lg-0 d-none d-md-inline">
+                        <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search" aria-label="Search">
+                    </form>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="alert alert-success mb-0 border-0 rounded-0" role="alert">
+            <div class="text-center">
+                <i aria-hidden="true" class="fa fa-info-circle"></i> Counterparty NFTs are now available on <a href="/opensea" target="_blank">OpenSea.io</a> thanks to <a href="https://circuitsofvalue.com/?ref=bitcorns" target="_blank">Emblem Vaults</a>.
+            </div>
+        </div>
+        <main role="main">
+            <div class="container">
+    <h1 class="display-4 mt-5 mb-4">
+    CORN TANG CLAN
+</h1>
+    <div class="row mt-5">
+    <div class="col">
+        <div class="card">
+            <google-map v-bind:lat="39.828175" v-bind:lng="-98.5795" v-bind:zoom="2" coop="corn-tang-clan"></google-map>
+        </div>
+    </div>
+</div><div class="row mt-5">
+    <div class="col">
+        <div class="card">
+            <div class="card-header">
+                <ul class="nav nav-tabs card-header-tabs" id="cardsTab" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="farms-tab" data-toggle="tab" href="#farms" role="tab" aria-controls="farms" aria-selected="true">Farms <span class="badge badge-dark">29</span></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="card-body">
+                <div class="tab-content" id="cardsTabContent">
+                    <div class="tab-pane fade show active" id="farms" role="tabpanel" aria-labelledby="farms-tab">
+                        <p>Welcome to the Clan! We study ancient Shaolin farming principles, play loud music for our killer bees, &amp; beneath the surface we host honey badger cage fights. #weacceptcrops.</p>
+<div class="table-responsive">
+    <table class="table mb-0 text-left" style="overflow-y: auto;white-space: nowrap;">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Crops</th>
+                <th scope="col">Bitcorn</th>
+                <th scope="col">Harvested</th>
+                <th scope="col">Effective</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        <a href="/farms/15FPgnpZuNyZLVLsyB6UdFicsVvWFJXNve">Despacito Dairy Farms</a>
+                    </td>
+                    <td>3.85019048</td>
+                    <td>673,426</td>
+                    <td>821,658</td>
+                    <td>1,128,139</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1bbbSqqR8ikdy7aFjzxbAg36mm1hrdhE8">DJPEPE Alpha Farm</a>
+                    </td>
+                    <td>3.56163802</td>
+                    <td>563,350</td>
+                    <td>583,871</td>
+                    <td>841,377</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1HuhQPBBhmT9nAeFx2r7WShMtDzz6Uw7Wp">Corn to Daddy Farm</a>
+                    </td>
+                    <td>1.11111111</td>
+                    <td>230,585</td>
+                    <td>233,324</td>
+                    <td>320,820</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/19ZJHryv9VUMrK1NXrhg93DodDs19pySGf">Watch Your Step Farm</a>
+                    </td>
+                    <td>1.00000000</td>
+                    <td>177,434</td>
+                    <td>157,500</td>
+                    <td>236,250</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1G9FNrVAzib6zYGxpbKmYqH1PnsC2sw3hP">NO LOVE FOR CITY CROPS</a>
+                    </td>
+                    <td>0.87000000</td>
+                    <td>95,149</td>
+                    <td>183,480</td>
+                    <td>251,989</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/165RSk13jh4hTaJCYj93GFS3c4nQdimRr9">CULTURE OF HONOR FARM</a>
+                    </td>
+                    <td>0.18399181</td>
+                    <td>34,137</td>
+                    <td>181,966</td>
+                    <td>220,283</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14cvk4p4LN2Lpn4AzkjUHDr7A2tKerMhzk">Cooper Farm</a>
+                    </td>
+                    <td>0.17497910</td>
+                    <td>7,431</td>
+                    <td>87,507</td>
+                    <td>107,133</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/17Xw41Zg2zxNV5DcCPQ28TdSVaAwk1SpdA">FrogVision</a>
+                    </td>
+                    <td>1.00227550</td>
+                    <td>166,213</td>
+                    <td>44,766</td>
+                    <td>67,149</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14oQsD5QyM9WxGhsqqwjHJkZmvmNP8F7w4">Cornbase</a>
+                    </td>
+                    <td>0.20000000</td>
+                    <td>50,650</td>
+                    <td>42,000</td>
+                    <td>57,750</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1H5XFFX1EUS38DSZRxqEK2hPzMJKcuoFzW">Corn Islands</a>
+                    </td>
+                    <td>0.53238810</td>
+                    <td>146,544</td>
+                    <td>51,213</td>
+                    <td>76,820</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1KfPvuQ32dECVtAUYpHAafx1kF3HcG4TqS">Robit Corndavi</a>
+                    </td>
+                    <td>0.44700430</td>
+                    <td>89,210</td>
+                    <td>46,928</td>
+                    <td>70,392</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/18mxQdLxcLstD6ttbHykvEoAYdu4eADtEf">Indelible Acres</a>
+                    </td>
+                    <td>0.22500000</td>
+                    <td>49,129</td>
+                    <td>46,588</td>
+                    <td>64,304</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/175SqKu9i3N7iPmXLisUAHEsXAKQnaF5cb">JB&#039;s Bouncy Melon Farm</a>
+                    </td>
+                    <td>0.10000000</td>
+                    <td>22,990</td>
+                    <td>15,746</td>
+                    <td>23,619</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/18jNk2NpNNkNkfpTytA5xFLDsokEr11gfH">The Corn Hub</a>
+                    </td>
+                    <td>0.11000000</td>
+                    <td>21,892</td>
+                    <td>23,092</td>
+                    <td>31,751</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1EAECn7nzqMbk7FD3qa1dvbYkWj58iSV69">Don Vito Cornleone Crops</a>
+                    </td>
+                    <td>0.10300000</td>
+                    <td>6,986</td>
+                    <td>21,360</td>
+                    <td>29,415</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16aZDCvD6w1x25qYNWDrXLUswEXiUU9ttr">Ant Farm</a>
+                    </td>
+                    <td>0.03715778</td>
+                    <td>396</td>
+                    <td>12,892</td>
+                    <td>16,713</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1PQiibCMY6cot9iJoBojgZX6QPEXf9oJyu">Corn Creek</a>
+                    </td>
+                    <td>0.05383706</td>
+                    <td>6,775</td>
+                    <td>16,175</td>
+                    <td>21,638</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14Ptfi8Xk6MfV6y7KfGARrSm9kpLkBKniM">C.R.E.A.M.</a>
+                    </td>
+                    <td>0.03120344</td>
+                    <td>7,225</td>
+                    <td>6,544</td>
+                    <td>8,997</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/15kdrhaUtFHwdNgcMvcWihYTKJZpAPz8N6">Mexican Street Corn</a>
+                    </td>
+                    <td>0.03000000</td>
+                    <td>2,751</td>
+                    <td>4,718</td>
+                    <td>7,077</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1PGaYGFNqxwUugi8x9CvDV7nphPd9AH7gD">Dank Farms ?</a>
+                    </td>
+                    <td>0.02500000</td>
+                    <td>4,588</td>
+                    <td>3,932</td>
+                    <td>5,898</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/12ypDVQMmK3rzeQbzUxhB4RPGT9xCiQM2Z">Chungking Mansions Agri-Lab</a>
+                    </td>
+                    <td>0.01000000</td>
+                    <td>2,092</td>
+                    <td>2,092</td>
+                    <td>2,876</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BcCB8AarTdo3KYBokLawMzUE7LPdAZB1p">ล้าน นา</a>
+                    </td>
+                    <td>0.00006038</td>
+                    <td>1,000</td>
+                    <td>3,466</td>
+                    <td>4,836</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/18EfuGpNNpjTvfbvqfaCYtnchgonzbvSoR">Bitcorn Farm #265</a>
+                    </td>
+                    <td>0.01038100</td>
+                    <td>1,900</td>
+                    <td>1,628</td>
+                    <td>2,442</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1E5LJXUG6MjWGwU36CrZLRRAYWETKM7z9k">Bitcorn Farm #125</a>
+                    </td>
+                    <td>0.01100000</td>
+                    <td>88,895</td>
+                    <td>1,698</td>
+                    <td>2,547</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DbYVtTqZ9trg1vNS5ntjpptHwVpdSTJvM">Anarc(orn)hy Syndicate Anarres</a>
+                    </td>
+                    <td>0.01200005</td>
+                    <td>4,257</td>
+                    <td>1,256</td>
+                    <td>1,884</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Ph11drSBRhuMkhD9gBiCB1QXRqsf4R9Qb">Discornatopia</a>
+                    </td>
+                    <td>0.01100000</td>
+                    <td>93,424</td>
+                    <td>1,148</td>
+                    <td>1,722</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1GbpCxnuWhfqYnh69jmtSo8QBD3rM4nQGX">Kanien&#039;kehá:ka Embassy</a>
+                    </td>
+                    <td>0.00250000</td>
+                    <td>451</td>
+                    <td>386</td>
+                    <td>579</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BWVrHQtxcTw45RSJ9PqPMTCq2YtbSLWqP">Lithuania Farm</a>
+                    </td>
+                    <td>0.00100000</td>
+                    <td>178</td>
+                    <td>152</td>
+                    <td>228</td>
+                </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1FRxFpP9XoRsvZFVqGtt4fjjgKe1h5tbAh">Abstract Farm</a>
+                    </td>
+                    <td>0.00003810</td>
+                    <td>128,338</td>
+                    <td>0</td>
+                    <td>0</td>
+                </tr>
+                        <tr>
+                <th>Total:</th>
+                <td>13.70675623</td>
+                <td>2,677,396</td>
+                <td>2,687,522</td>
+                <td>3,717,411</td>
+            </tr>
+        </tbody>
+    </table>
+</div>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+        </main>
+        <footer class="text-muted">
+            <div class="container">
+                <p class="float-right d-none d-sm-inline">
+                    <a href="https://plausible.io/bitcorns.com" target="_blank">Analytics</a>
+                </p>
+                <p>
+                    <a href="/cdn-cgi/l/email-protection#a3c1cad7c0ccd1cdc0d1ccd3d0e3c4cec2cacf8dc0ccce" class="mr-3">Contact</a>
+                    <a href="https://github.com/droplister/bitcorns.com" target="_blank" class="mr-3">Github</a>
+                    <a href="/privacy" class="mr-3">Privacy</a>
+                    <a href="/terms" class="mr-3">Terms</a>
+                    <a href="/api">API</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0c983479dfe841b7aa0943e3e52eb617","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!--ARCHIVE-NOTICE-->
+<div id="arch-bnr" style="position:fixed;top:0;left:0;right:0;z-index:99998;background:#1c1c1c;color:#ffd75e;text-align:center;padding:9px 14px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.3;box-shadow:0 1px 6px rgba(0,0,0,.3)">
+&#128230; <b>Archived snapshot</b> of bitcorns.com (June 2026). The game has been retired &mdash; you can browse, but interactive actions are disabled. <a href="/" style="color:#ffd75e">home</a>
+</div>
+<div id="arch-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.65)">
+  <div style="background:#fff;color:#222;max-width:400px;margin:18vh auto;padding:26px 24px;border-radius:12px;font-family:system-ui,sans-serif;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.4)">
+    <div style="font-size:34px">&#128230;</div>
+    <h3 style="margin:.4em 0">This is an archive</h3>
+    <p style="margin:.4em 0 1.2em;color:#555">bitcorns.com has been archived. This action isn&rsquo;t available &mdash; the live game has been retired. Feel free to keep browsing the snapshot.</p>
+    <button onclick="document.getElementById('arch-modal').style.display='none'" style="background:#1c1c1c;color:#ffd75e;border:0;padding:10px 22px;border-radius:8px;font-size:14px;cursor:pointer">Got it</button>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.body.style.marginTop=(parseInt(getComputedStyle(document.body).marginTop)||0)+44+'px';
+  function notice(e){e.preventDefault();e.stopPropagation();document.getElementById('arch-modal').style.display='block';return false;}
+  document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',notice,true);});
+  // disable obvious action buttons that aren't links
+  document.querySelectorAll('button[type=submit],input[type=submit]').forEach(function(b){b.addEventListener('click',notice,true);});
+});
+</script>
+
+</body>
+</html>

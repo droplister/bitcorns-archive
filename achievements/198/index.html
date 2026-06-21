@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer data-domain="bitcorns.com" src="https://plausible.io/js/plausible.js"></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="XpMVVAjQt969Tz3mLtBq6BRR5ZdkDlipMuHLjlrS">
+
+    <!-- Title Tags -->
+    <title>Trading Cards &ndash; Bitcorn Crops</title>
+    <meta name="description" content="">
+
+    <!-- Stylesheets -->
+    <link href="/favicon.ico" rel="icon">
+    <link href="/css/app.css" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="/js/app.js" defer></script>
+
+    <!--
+     /$$       /$$   /$$                                            
+    | $$      |__/  | $$                                            
+    | $$$$$$$  /$$ /$$$$$$    /$$$$$$$  /$$$$$$   /$$$$$$  /$$$$$$$ 
+    | $$__  $$| $$|_  $$_/   /$$_____/ /$$__  $$ /$$__  $$| $$__  $$
+    | $$  \ $$| $$  | $$    | $$      | $$  \ $$| $$  \__/| $$  \ $$
+    | $$  | $$| $$  | $$ /$$| $$      | $$  | $$| $$      | $$  | $$
+    | $$$$$$$/| $$  |  $$$$/|  $$$$$$$|  $$$$$$/| $$      | $$  | $$
+    |_______/ |__/   \___/   \_______/ \______/ |__/      |__/  |__/
+    -->
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="collapse bg-dark" id="navbarHeader">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-8 py-4">
+                            <h4 class="text-white">Bitcorn Crops</h4>
+                            <p class="text-muted">Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate BITCORN. BITCORN cannot be bought, rather, it gets harvested by bitcoin addresses ("farms") proportionate to their share of 100 CROPS. Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</p>
+                        </div>
+                        <div class="col-sm-4 py-4 d-none d-sm-inline">
+                            <h4 class="text-white">Contact</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="https://t.me/bitcorns" class="text-white" target="_blank">Telegram</a></li>
+                                <li><a href="https://twitter.com/bitcorncrops" class="text-white" target="_blank">Twitter</a></li>
+                                <li><a href="/cdn-cgi/l/email-protection#7e1c170a1d110c101d0c110e0d3e19131f1712501d1113" class="text-white">E-mail</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark navbar-expand bg-dark">
+                <div class="container-fluid d-flex justify-content-between">
+                    <a href="https://bitcorns.com" class="navbar-brand">
+                        &#x1f33d; <span class="d-none d-lg-inline">Bitcorn</span>
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/farms">Farms</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/coops">Coops</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/harvests">Harvests</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/rules">Rules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/cards">Cards</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/tokens">Tokens</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="almanac_dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
+                                <div class="dropdown-menu" aria-labelledby="almanac_dropdown">
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/coops">Coops</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/tokens">Tokens</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/harvests">Harvests</a>
+                                    <a class="dropdown-item" href="/achievements">Achievements</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/rules">Game Rules</a>
+                                    <a class="dropdown-item" href="/cards/create">Submit Card</a>
+                                    <a class="dropdown-item" href="https://medium.com/@BitcornCrops" target="_blank">Bitcorn Blog</a>
+                                    <a class="dropdown-item" href="https://shop.bitcorns.com" target="_blank">Memorabilia</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <form action="/farms" method="GET" class="form-inline my-2 my-lg-0 d-none d-md-inline">
+                        <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search" aria-label="Search">
+                    </form>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="alert alert-success mb-0 border-0 rounded-0" role="alert">
+            <div class="text-center">
+                <i aria-hidden="true" class="fa fa-info-circle"></i> Counterparty NFTs are now available on <a href="/opensea" target="_blank">OpenSea.io</a> thanks to <a href="https://circuitsofvalue.com/?ref=bitcorns" target="_blank">Emblem Vaults</a>.
+            </div>
+        </div>
+        <main role="main">
+            <div class="container">
+    <a href="/achievements" Class="btn btn-primary float-right mt-3">
+    &laquo; Back
+</a>
+<h1 class="display-4 mt-5">
+    Trading Cards
+</h1>
+<p>Traded for 10,000 BITCORN on the Counterparty DEX.</p>    <div class="row mt-5">
+    <div class="col">
+        <div class="card">
+            <div class="card-header">
+                <ul class="nav nav-tabs card-header-tabs" id="achievementsTab" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="unlocked-tab" data-toggle="tab" href="#unlocked" role="tab" aria-controls="unlocked" aria-selected="true">      
+                            Unlocked <span class="badge badge-dark">32</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="locked-tab" data-toggle="tab" href="#locked" role="tab" aria-controls="locked" aria-selected="true">
+                            Locked <span class="badge badge-dark">9</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="card-body">
+                <div class="tab-content" id="achievementsTabContent">
+                    <div class="tab-pane fade show active" id="unlocked" role="tabpanel" aria-labelledby="unlocked-tab">
+                        <div class="table-responsive">
+    <table class="table mb-0 text-left" style="overflow-y: auto;white-space: nowrap;">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Points</th>
+                <th scope="col">Achieved</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BfbEGGtu5hvFBdTuYPtgVMvHboZHtdJ7Y">Night Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Dec 13, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/17TkmnxyBmtGBRgiQ4Y8Wa8HYYz6WWUtLj">Bitnakorn</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Dec 26, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Ph11drSBRhuMkhD9gBiCB1QXRqsf4R9Qb">Discornatopia</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 02, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1PCbvKRNii3qQC9HeUHvj3okDnYMH3d7vN">Bitcorn Battle</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 02, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/17c1FF2xXQ2wojoSR2DXgvrKsqVVQwpCFa">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 22, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BcCB8AarTdo3KYBokLawMzUE7LPdAZB1p">ล้าน นา</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>May 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BH9sBVQ645gx2D3pfkc95SSvvEXpFhw2N">The shelter</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>May 11, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/14N7MdAy3yb2FmGodrrruysuadDdtRkH6S">Cornucopia</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>May 30, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1H5XFFX1EUS38DSZRxqEK2hPzMJKcuoFzW">Corn Islands</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jun 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/17Xw41Zg2zxNV5DcCPQ28TdSVaAwk1SpdA">FrogVision</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jun 09, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Q5G53t1nPBBVkAQTcNesaLtA7tb1DqGnc">Yubicorn &quot;art&quot; Farm - LOOT ME!</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jun 17, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/15naLUUTLZPtUc6bVHfWMWeuqVBNPUA28C">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jul 08, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1KacrYMuQW5eqLbrYUotQ1mdsVpxin6hC9">Na, field of dreams is tight</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 03, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1691c3ZYSNmJc3PJGnkex5fnFdsw34LH57">Farm Titicaca</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 13, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1JuFTYrA8dkyBvor2puWqTtjM1YW1hp9Xc">Detroit Farm ?</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Nov 20, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/12LVy8RW3ahjy39G2Tdfm6YZUnveWKQg7t">Bitcorn Farm #1</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Apr 04, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DLyyj4LonwkngVKFuj2yXMHhPAYsNyJH8">Bay Area Farms</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Aug 18, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1He3PSaeW2CDnco8W8BKygfwM25MEwBLg1">CORN MAIZEUM</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Sep 19, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16MA6PPZ4ShGDQ5EQ1TsmceVDtR82BLsEe">Zombie Cornpopalypse</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Sep 25, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/16aZDCvD6w1x25qYNWDrXLUswEXiUU9ttr">Ant Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Sep 29, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1JWW2TLJ5zSM1qG29NM7hs6bEMezcx8E9z">Yorktown Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Sep 30, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1FRxFpP9XoRsvZFVqGtt4fjjgKe1h5tbAh">Abstract Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 03, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1Mb5NTTZxDNo1ccASBdX7AP5zGD7czkoFW">SCREAMING SUN</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Oct 19, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/13ePvW1ACGWGCEspaSLqQPaSRJdaJYXkpz">Permacornture</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Nov 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1sLGvxHWrbp1RdysdTFHUZKe9iCif95Mt">Kamakura Korn</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Nov 11, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1LnaWxuVoQB6dHjySY98bfTRMzem4QygmV">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Nov 17, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/15Pi6naYhS4GVL44V3vDZCeBsBZcwnm6QH">ZIMA BLUE FARM</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Dec 22, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/176fnxLfR3kSFS15F82LRzU4raJk2Nya1z">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Dec 23, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/12qSfmkkXZfFuExxT6SDFFzGdkNsrFArog">NO CROPPER</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Dec 24, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BTqJzuYn8SvmbgXrJr4g8QP7hypBDeYsN">The Slaughterhouse</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 03, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1BmjUDRPjhf8hRjfm6QiFkDNMZJceW5Kva">Anime Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Jan 25, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/19zDenjjeDrc79yXkgZUeNtBG6rvqsTzEo">Maries Happy Farm</a>
+                    </td>
+                    <td>10,000</td>
+                                            <td>Aug 03, 2022</td>
+                                    </tr>
+                    </tbody>
+    </table>
+</div>                    </div>
+                    <div class="tab-pane fade" id="locked" role="tabpanel" aria-labelledby="locked-tab">
+                        <div class="table-responsive">
+    <table class="table mb-0 text-left" style="overflow-y: auto;white-space: nowrap;">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Points</th>
+                <th scope="col">Progress</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        <a href="/farms/1A6rb44oTmexZsS2vN1NmhqTEXK9q6x1FM">NO CROPPER</a>
+                    </td>
+                    <td>7,500</td>
+                                            <td>75%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1STACKukgv78evq6PrqxAChbW6BKKCopX">The Bitcorn Bin</a>
+                    </td>
+                    <td>7,500</td>
+                                            <td>75%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1CKDZhRxSayuJUujQ7VeQ7xDCQTF8cE8or">NO CROPPER</a>
+                    </td>
+                    <td>1,000</td>
+                                            <td>10%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1HUJu43ZrmxEvXT6DiVCnkmzTaQ1Xv121p">NO CROPPER</a>
+                    </td>
+                    <td>900</td>
+                                            <td>9%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1PynpNQCVHq734yM7pKFgJPDsaQpLrjV9h">Boris Bitcorn Farm</a>
+                    </td>
+                    <td>300</td>
+                                            <td>3%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/13eJnHaD25Ti1rZ58f5ZNStxDDRyVLJ3R6">NO CROPPER</a>
+                    </td>
+                    <td>0</td>
+                                            <td>0%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1DDsNLqFAPUaDthkzWumMreLsyGkKBpJ8R">Don&#039;t Panic</a>
+                    </td>
+                    <td>0</td>
+                                            <td>0%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/159Gb9iFc7VTLk6NFb9WwRyEokeFA12RPx">NO CROPPER</a>
+                    </td>
+                    <td>0</td>
+                                            <td>0%</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/farms/1RogerFbX3kMby1eugCLEJAiwTMTya5nw">NO CROPPER</a>
+                    </td>
+                    <td>0</td>
+                                            <td>0%</td>
+                                    </tr>
+                    </tbody>
+    </table>
+</div>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div></div>
+        </main>
+        <footer class="text-muted">
+            <div class="container">
+                <p class="float-right d-none d-sm-inline">
+                    <a href="https://plausible.io/bitcorns.com" target="_blank">Analytics</a>
+                </p>
+                <p>
+                    <a href="/cdn-cgi/l/email-protection#14767d60777b667a77667b6467547379757d783a777b79" class="mr-3">Contact</a>
+                    <a href="https://github.com/droplister/bitcorns.com" target="_blank" class="mr-3">Github</a>
+                    <a href="/privacy" class="mr-3">Privacy</a>
+                    <a href="/terms" class="mr-3">Terms</a>
+                    <a href="/api">API</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0c983479dfe841b7aa0943e3e52eb617","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!--ARCHIVE-NOTICE-->
+<div id="arch-bnr" style="position:fixed;top:0;left:0;right:0;z-index:99998;background:#1c1c1c;color:#ffd75e;text-align:center;padding:9px 14px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.3;box-shadow:0 1px 6px rgba(0,0,0,.3)">
+&#128230; <b>Archived snapshot</b> of bitcorns.com (June 2026). The game has been retired &mdash; you can browse, but interactive actions are disabled. <a href="/" style="color:#ffd75e">home</a>
+</div>
+<div id="arch-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.65)">
+  <div style="background:#fff;color:#222;max-width:400px;margin:18vh auto;padding:26px 24px;border-radius:12px;font-family:system-ui,sans-serif;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.4)">
+    <div style="font-size:34px">&#128230;</div>
+    <h3 style="margin:.4em 0">This is an archive</h3>
+    <p style="margin:.4em 0 1.2em;color:#555">bitcorns.com has been archived. This action isn&rsquo;t available &mdash; the live game has been retired. Feel free to keep browsing the snapshot.</p>
+    <button onclick="document.getElementById('arch-modal').style.display='none'" style="background:#1c1c1c;color:#ffd75e;border:0;padding:10px 22px;border-radius:8px;font-size:14px;cursor:pointer">Got it</button>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.body.style.marginTop=(parseInt(getComputedStyle(document.body).marginTop)||0)+44+'px';
+  function notice(e){e.preventDefault();e.stopPropagation();document.getElementById('arch-modal').style.display='block';return false;}
+  document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',notice,true);});
+  // disable obvious action buttons that aren't links
+  document.querySelectorAll('button[type=submit],input[type=submit]').forEach(function(b){b.addEventListener('click',notice,true);});
+});
+</script>
+
+</body>
+</html>

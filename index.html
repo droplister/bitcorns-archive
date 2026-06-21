@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer data-domain="bitcorns.com" src="https://plausible.io/js/plausible.js"></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="sB9YROpfiv683f0G8XuSdE3HhQyuYI7SPkYiUK1E">
+
+    <!-- Title Tags -->
+    <title>Blockchain Farming Game &ndash; Bitcorn Crops</title>
+    <meta name="description" content="">
+
+    <!-- Stylesheets -->
+    <link href="/favicon.ico" rel="icon">
+    <link href="/css/app.css" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="/js/app.js" defer></script>
+
+    <!--
+     /$$       /$$   /$$                                            
+    | $$      |__/  | $$                                            
+    | $$$$$$$  /$$ /$$$$$$    /$$$$$$$  /$$$$$$   /$$$$$$  /$$$$$$$ 
+    | $$__  $$| $$|_  $$_/   /$$_____/ /$$__  $$ /$$__  $$| $$__  $$
+    | $$  \ $$| $$  | $$    | $$      | $$  \ $$| $$  \__/| $$  \ $$
+    | $$  | $$| $$  | $$ /$$| $$      | $$  | $$| $$      | $$  | $$
+    | $$$$$$$/| $$  |  $$$$/|  $$$$$$$|  $$$$$$/| $$      | $$  | $$
+    |_______/ |__/   \___/   \_______/ \______/ |__/      |__/  |__/
+    -->
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="collapse bg-dark" id="navbarHeader">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-8 py-4">
+                            <h4 class="text-white">Bitcorn Crops</h4>
+                            <p class="text-muted">Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate BITCORN. BITCORN cannot be bought, rather, it gets harvested by bitcoin addresses ("farms") proportionate to their share of 100 CROPS. Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</p>
+                        </div>
+                        <div class="col-sm-4 py-4 d-none d-sm-inline">
+                            <h4 class="text-white">Contact</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="https://t.me/bitcorns" class="text-white" target="_blank">Telegram</a></li>
+                                <li><a href="https://twitter.com/bitcorncrops" class="text-white" target="_blank">Twitter</a></li>
+                                <li><a href="/cdn-cgi/l/email-protection#7f1d160b1c100d111c0d100f0c3f18121e1613511c1012" class="text-white">E-mail</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark navbar-expand bg-dark">
+                <div class="container-fluid d-flex justify-content-between">
+                    <a href="/" class="navbar-brand">
+                        &#x1f33d; <span class="d-none d-lg-inline">Bitcorn</span>
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/farms">Farms</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/coops">Coops</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/harvests">Harvests</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/rules">Rules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/cards">Cards</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/tokens">Tokens</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="almanac_dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
+                                <div class="dropdown-menu" aria-labelledby="almanac_dropdown">
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/coops">Coops</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/tokens">Tokens</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/harvests">Harvests</a>
+                                    <a class="dropdown-item" href="/achievements">Achievements</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/rules">Game Rules</a>
+                                    <a class="dropdown-item" href="/cards/create">Submit Card</a>
+                                    <a class="dropdown-item" href="https://medium.com/@BitcornCrops" target="_blank">Bitcorn Blog</a>
+                                    <a class="dropdown-item" href="https://shop.bitcorns.com" target="_blank">Memorabilia</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <form action="/farms" method="GET" class="form-inline my-2 my-lg-0 d-none d-md-inline">
+                        <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search" aria-label="Search">
+                    </form>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="alert alert-success mb-0 border-0 rounded-0" role="alert">
+            <div class="text-center">
+                <i aria-hidden="true" class="fa fa-info-circle"></i> Counterparty NFTs are now available on <a href="/opensea" target="_blank">OpenSea.io</a> thanks to <a href="https://circuitsofvalue.com/?ref=bitcorns" target="_blank">Emblem Vaults</a>.
+            </div>
+        </div>
+        <main role="main">
+            <div class="container">
+    <a href="https://t.me/bitcorns" class="btn btn-outline-primary mt-3 float-right" target="_blank">
+    <i class="fa fa-telegram"></i> <span class="d-none d-sm-inline">Telegram</span>
+</a>
+<h1 class="display-4 my-5 text-uppercase">
+    Bitcorn <span class="d-none d-sm-inline">Crops</span>
+</h1>    <div class="row">
+    <div class="col">
+        <div class="card">
+            <google-map v-bind:lat="45" v-bind:lng="0" v-bind:zoom="2"></google-map>
+        </div>
+    </div>
+</div>
+<h3 class="lead text-muted text-center d-none d-md-block mt-3">
+    <em>Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate the most BITCORN.  Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</em>
+</h3><div class="alert alert-success my-5 text-center">
+    <strong>New Here?</strong>
+    <strong>
+        <a href="https://t.me/bitcorns" target="_blank">
+            Join our Telegram!
+        </a>
+    </strong>
+</div><h2 class="display-4 my-5">
+    <span class="d-none d-sm-inline">Featured</span> Farms
+</h2>
+<div class="row">
+            <div class="col-12 col-sm-6 col-md-4 mb-5">
+            <div class="card">
+    <a href="/farms/1KacrYMuQW5eqLbrYUotQ1mdsVpxin6hC9">
+        <img loading="lazy" src="/storage/farms/YJwYDa6RO8qmop5Y1MclnjkI1c9UIqmsAQC51AXF.jpg" alt="Na, field of dreams is tight" class="card-img-top" />
+    </a>
+    <div class="card-body">
+        <a href="/farms/1KacrYMuQW5eqLbrYUotQ1mdsVpxin6hC9" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/farms/1KacrYMuQW5eqLbrYUotQ1mdsVpxin6hC9">
+                Na, field of dreams is tight
+            </a>
+        </h4>
+        <p class="card-text">
+            CROPS: 0.69004748
+        </p>
+    </div>
+    <div class="card-footer">
+        <div class="row text-muted">
+            <div class="col">
+                Feb 01, 2018
+            </div>
+            <div class="col text-right">
+                Harvests: 16
+            </div>
+        </div>
+    </div>
+</div>        </div>
+                <div class="col-12 col-sm-6 col-md-4 mb-5">
+            <div class="card">
+    <a href="/farms/17TkmnxyBmtGBRgiQ4Y8Wa8HYYz6WWUtLj">
+        <img loading="lazy" src="/storage/farms/GhaG0npzrxmpl9P70vCD4Hf5yHkSYWNY2UHe4UNL.jpeg" alt="Bitnakorn" class="card-img-top" />
+    </a>
+    <div class="card-body">
+        <a href="/farms/17TkmnxyBmtGBRgiQ4Y8Wa8HYYz6WWUtLj" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/farms/17TkmnxyBmtGBRgiQ4Y8Wa8HYYz6WWUtLj">
+                Bitnakorn
+            </a>
+        </h4>
+        <p class="card-text">
+            CROPS: 0.28128128
+        </p>
+    </div>
+    <div class="card-footer">
+        <div class="row text-muted">
+            <div class="col">
+                Feb 25, 2018
+            </div>
+            <div class="col text-right">
+                Harvests: 16
+            </div>
+        </div>
+    </div>
+</div>        </div>
+                    <div class="col-12 col-sm-6 col-md-4 mb-5">
+            <div class="card">
+    <a href="/farms/16aZDCvD6w1x25qYNWDrXLUswEXiUU9ttr">
+        <img loading="lazy" src="/storage/farms/Gk2tWFDqGIObuTrusNg31BkFwniN9v8iOTCoMObQ.jpg" alt="Ant Farm" class="card-img-top" />
+    </a>
+    <div class="card-body">
+        <a href="/farms/16aZDCvD6w1x25qYNWDrXLUswEXiUU9ttr" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/farms/16aZDCvD6w1x25qYNWDrXLUswEXiUU9ttr">
+                Ant Farm
+            </a>
+        </h4>
+        <p class="card-text">
+            CROPS: 0.03715778
+        </p>
+    </div>
+    <div class="card-footer">
+        <div class="row text-muted">
+            <div class="col">
+                Feb 18, 2018
+            </div>
+            <div class="col text-right">
+                Harvests: 16
+            </div>
+        </div>
+    </div>
+</div>        </div>
+                    <div class="w-100"></div>
+                    <div class="col-12 col-sm-6 col-md-4 mb-5 d-none d-md-inline">
+            <div class="card">
+    <a href="/farms/1JWW2TLJ5zSM1qG29NM7hs6bEMezcx8E9z">
+        <img loading="lazy" src="/storage/farms/RX8pYr0Qd2a4ZItZKqMOQujenmvL1raOLuTc8BA9.jpeg" alt="Yorktown Farm" class="card-img-top" />
+    </a>
+    <div class="card-body">
+        <a href="/farms/1JWW2TLJ5zSM1qG29NM7hs6bEMezcx8E9z" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/farms/1JWW2TLJ5zSM1qG29NM7hs6bEMezcx8E9z">
+                Yorktown Farm
+            </a>
+        </h4>
+        <p class="card-text">
+            CROPS: 0.25935000
+        </p>
+    </div>
+    <div class="card-footer">
+        <div class="row text-muted">
+            <div class="col">
+                Jun 19, 2018
+            </div>
+            <div class="col text-right">
+                Harvests: 15
+            </div>
+        </div>
+    </div>
+</div>        </div>
+                    <div class="col-12 col-sm-6 col-md-4 mb-5 d-none d-md-inline">
+            <div class="card">
+    <a href="/farms/1A6rb44oTmexZsS2vN1NmhqTEXK9q6x1FM">
+        <img loading="lazy" src="/images/default/0.jpg" alt="NO CROPPER" class="card-img-top" />
+    </a>
+    <div class="card-body">
+        <a href="/farms/1A6rb44oTmexZsS2vN1NmhqTEXK9q6x1FM" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/farms/1A6rb44oTmexZsS2vN1NmhqTEXK9q6x1FM">
+                NO CROPPER
+            </a>
+        </h4>
+        <p class="card-text">
+            CROPS: 0.00000000
+        </p>
+    </div>
+    <div class="card-footer">
+        <div class="row text-muted">
+            <div class="col">
+                Jun 10, 2018
+            </div>
+            <div class="col text-right">
+                Harvests: 14
+            </div>
+        </div>
+    </div>
+</div>        </div>
+                    <div class="col-12 col-sm-6 col-md-4 mb-5 d-none d-md-inline">
+            <div class="card">
+    <a href="/farms/1AbcJh8mzJ9kDbX4n33mCR78cEabNB5G34">
+        <img loading="lazy" src="/storage/farms/eSSq0rC4Tsscm6koNyRrArfmZH6O0mtrnoGpYKQN.jpeg" alt="MAIZE DISCOUNT LIQUOR" class="card-img-top" />
+    </a>
+    <div class="card-body">
+        <a href="/farms/1AbcJh8mzJ9kDbX4n33mCR78cEabNB5G34" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/farms/1AbcJh8mzJ9kDbX4n33mCR78cEabNB5G34">
+                MAIZE DISCOUNT LIQUOR
+            </a>
+        </h4>
+        <p class="card-text">
+            CROPS: 0.00627353
+        </p>
+    </div>
+    <div class="card-footer">
+        <div class="row text-muted">
+            <div class="col">
+                Aug 11, 2018
+            </div>
+            <div class="col text-right">
+                Harvests: 14
+            </div>
+        </div>
+    </div>
+</div>        </div>
+            </div>
+<div class="text-center mb-4">
+    <a href="/farms" class="btn btn-primary btn-lg">
+        <i aria-hidden="true" class="fa fa-search"></i> Explore Farms
+    </a>
+</div><h2 class="display-4 mb-5">
+    <span class="d-none d-sm-inline">Featured</span> Cards
+</h2>
+<div class="row">
+            <div class="col-6 col-sm-4 col-lg-3 mb-4 text-center">
+            <a href="/cards/CORNPUTER">
+    <img loading="lazy" src="/storage/tokens/N0j0mpC4Digc6uIUHpaL7dkMKPCdhJKrE4H2NpR3.png" width="100%" alt="CORNPUTER" class="mb-3" />
+</a>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CORNPUTER" class="text-dark">
+        CORNPUTER
+    </a>
+</h6>        </div>
+                    <div class="col-6 col-sm-4 col-lg-3 mb-4 text-center">
+            <a href="/cards/CYBERCORN">
+    <img loading="lazy" src="/storage/tokens/b85ngaw7HFxjBGuhVvHGDbLnjJHtUoT3FQVRPcTT.gif" width="100%" alt="CYBERCORN" class="mb-3" />
+</a>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CYBERCORN" class="text-dark">
+        CYBERCORN
+    </a>
+</h6>        </div>
+                    <div class="col-6 col-sm-4 col-lg-3 mb-4 text-center">
+            <a href="/cards/WIZARDOFCOBZ">
+    <img loading="lazy" src="/storage/tokens/WIZARDOFCOBZ.png" width="100%" alt="WIZARDOFCOBZ" class="mb-3" />
+</a>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/WIZARDOFCOBZ" class="text-dark">
+        WIZARDOFCOBZ
+    </a>
+</h6>        </div>
+                    <div class="col-6 col-sm-4 col-lg-3 mb-4 text-center">
+            <a href="/cards/BILLYMAIZE">
+    <img loading="lazy" src="/storage/tokens/BILLYMAIZE.png" width="100%" alt="BILLYMAIZE" class="mb-3" />
+</a>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/BILLYMAIZE" class="text-dark">
+        BILLYMAIZE
+    </a>
+</h6>        </div>
+                    <div class="w-100"></div>
+                    <div class="col-6 col-sm-4 col-lg-3 mb-4 text-center d-none d-md-inline">
+            <a href="/cards/CORNWALLIS">
+    <img loading="lazy" src="/storage/tokens/CORNWALLIS.png" width="100%" alt="CORNWALLIS" class="mb-3" />
+</a>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CORNWALLIS" class="text-dark">
+        CORNWALLIS
+    </a>
+</h6>        </div>
+                    <div class="col-6 col-sm-4 col-lg-3 mb-4 text-center d-none d-md-inline">
+            <a href="/cards/CORNYEEZUS">
+    <img loading="lazy" src="/storage/tokens/CORNYEEZUS.gif" width="100%" alt="CORNYEEZUS" class="mb-3" />
+</a>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CORNYEEZUS" class="text-dark">
+        CORNYEEZUS
+    </a>
+</h6>        </div>
+                    <div class="col-6 col-sm-4 col-lg-3 mb-4 text-center d-none d-md-inline">
+            <a href="/cards/ELOTE">
+    <img loading="lazy" src="/storage/tokens/ELOTE.png" width="100%" alt="ELOTE" class="mb-3" />
+</a>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/ELOTE" class="text-dark">
+        ELOTE
+    </a>
+</h6>        </div>
+                    <div class="col-6 col-sm-4 col-lg-3 mb-4 text-center d-none d-md-inline">
+            <a href="/cards/RARECORN">
+    <img loading="lazy" src="/storage/tokens/RARECORN.jpg" width="100%" alt="RARECORN" class="mb-3" />
+</a>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/RARECORN" class="text-dark">
+        RARECORN
+    </a>
+</h6>        </div>
+            </div>
+<div class="text-center mb-5">
+    <a href="/cards" class="btn btn-primary btn-lg">
+        <i aria-hidden="true" class="fa fa-list"></i> Card Directory
+    </a>
+</div><div class="alert alert-success my-5 text-center">
+    <strong>Are you a meme engineer? </strong>
+    <a href="/cards/create">Submit a Card</a> to the Bitcorn Crops game to earn the respect (and CORN) of many humble farmers!
+</div><h2 class="display-4 my-5">
+    How to Play
+</h2>
+<div class="card">
+    <div class="card-header">
+        Overview
+    </div>
+    <div class="card-body">
+        <div class="row">
+            <div class="col-sm-4 col-lg-3">
+                <img loading="lazy" src="/images/tiles/LAMBOGARAGE.png" alt="LAMBOGARAGE" width="100%" />
+            </div>
+            <div class="col-sm-8 col-lg-9">
+                <p class="card-text">
+                    The object of the <strong>BITCORN CROPS</strong> game is to become the wealthiest player through harvesting and collecting <a href="/tokens/BITCORN">BITCORN</a>. The player who collects the most bitcorn at the end of the game wins.
+                </p>
+                <p class="card-text">
+                    By owning <a href="/tokens/CROPS">CROPS</a>, players establish their Bitcoin addresses as <a href="/farms">farms</a> on Bitcorns.com. With a farm, players can <a href="/harvests">harvest crops</a> for a bitcorn reward.
+                </p>
+                <p class="card-text">
+                    Between harvests, players can customize their farm's look, location, and <a href="/cards">in-game assets</a>, immersing themselves in the <a href="#">Bitcorn world</a>. It's even possible to <a href="/coops">join forces</a>!
+                </p>
+                <p class="cart-text">
+                    <a href="/rules" class="btn btn-sm btn-outline-primary">
+                        <i class="fa fa-list"></i>
+                        Game Rules
+                    </a>
+                    <a href="https://github.com/droplister/bitcorns.com/wiki" class="btn btn-sm btn-outline-primary" target="_blank">
+                        <i class="fa fa-github"></i>
+                        Game Wiki
+                    </a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div><h2 class="display-4 my-5" style="white-space: nowrap;">
+    <img loading="lazy" src="/images/tokens/CROPS.png" alt="CROPS access token" class="float-left mr-3 d-none d-sm-inline" width="60" />
+    Buy CROPS
+    <small class="lead d-none d-sm-inline">
+        Establish a Farm
+    </small>
+</h2>
+<div class="card-deck mb-3 text-center">
+    <div class="card mb-5 box-shadow">
+        <div class="card-header">
+            <h4 class="my-0 font-weight-normal">Basic Access</h4>
+        </div>
+        <div class="card-body">
+            <h1 class="card-title pricing-card-title">Sold Out</h1>
+            <ul class="list-unstyled mt-3 mb-3">
+                <li>0.001 CROPS</li>
+            </ul>
+            <p class="card-text mb-4">
+                Receive an amount of CROPS sufficient to establish a Bitcorns.com farm and gain access to basic features, like updating farm names, locations, and descriptions.
+            </p>
+            <a href="/buy" class="btn btn-lg btn-block btn-primary">
+                <i class="fa fa-info-circle"></i>
+                More Info
+            </a>
+        </div>
+    </div>
+    <div class="card mb-5 box-shadow">
+        <div class="card-header">
+            <h4 class="my-0 font-weight-normal">Upload Access</h4>
+        </div>
+        <div class="card-body">
+            <h1 class="card-title pricing-card-title">Sold Out</h1>
+            <ul class="list-unstyled mt-3 mb-3">
+                <li>0.01 CROPS</li>
+            </ul>
+            <p class="card-text mb-4">
+                Receive an amount of CROPS sufficient to establish a Bitcorns.com farm and gain access to basic features, in addition to the ability to upload custom farm art.
+            </p>
+            <a href="/buy" class="btn btn-lg btn-block btn-primary">
+                <i class="fa fa-info-circle"></i>
+                More Info
+            </a>
+        </div>
+    </div>
+    <div class="card mb-5 box-shadow">
+        <div class="card-header">
+            <h4 class="my-0 font-weight-normal">XCP DEX</h4>
+        </div>
+        <div class="card-body">
+            <h1 class="card-title pricing-card-title">500 XCP</h1>
+            <ul class="list-unstyled mt-3 mb-3">
+                <li>1 CROPS = 500 XCP</li>
+            </ul>
+            <p class="card-text mb-4">
+                Other amounts may be available on the Counterparty DEX or directly from other members of the community. The last trade on occurred at a strike price of 500 XCP.
+            </p>
+            <a href="https://xcpdex.com/market/CROPS_XCP" class="btn btn-lg btn-block btn-primary" target="_blank">
+                <i class="fa fa-info-circle"></i>
+                More Info
+            </a>
+        </div>
+    </div>
+</div><div class="alert alert-success mb-5 text-center">
+    <strong>Are you cornfused?</strong>
+    <a href="https://t.me/bitcorns" target="_blank">Join our Telegram</a>! OR - Go deeper down the corn hole by visiting our neighbors in the Bitcorn community.
+</div><h2 class="display-4 my-5">
+    Neighbors
+</h2>
+<div class="row">
+    <div class="col-12 col-sm-6 mb-5">
+        <div class="card">
+            <a href="https://bitcorn.org" target="_blank">
+                <img loading="lazy" src="/images/websites/bitcorn-foundation.png" alt="Bitcorn Foundation" class="card-img-top" />
+            </a>
+            <div class="card-body">
+                <a href="https://bitcorn.org" class="btn btn-outline-primary pull-right" target="_blank">
+                    <i class="fa fa-map-marker"></i>
+                </a>
+                <h4 class="card-title">
+                    <a href="https://bitcorn.org" target="_blank">
+                        Bitcorn Foundation
+                    </a>
+                </h4>
+                <p class="card-text">
+                    Certified Cryptoart Provenance
+                </p>
+            </div>
+            <div class="card-footer">
+                Official Site
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 mb-5">
+        <div class="card">
+            <a href="https://shop.bitcorns.com" target="_blank">
+                <img loading="lazy" src="/images/websites/bitcorn-store.png" alt="Bitcorn Merch" class="card-img-top" />
+            </a>
+            <div class="card-body">
+                <a href="https://shop.bitcorns.com" class="btn btn-outline-primary pull-right" target="_blank">
+                    <i class="fa fa-map-marker"></i>
+                </a>
+                <h4 class="card-title">
+                    <a href="https://shop.bitcorns.com" target="_blank">
+                        Bitcorn Merch
+                    </a>
+                </h4>
+                <p class="card-text">
+                    Authentic Memorabilia
+                </p>
+            </div>
+            <div class="card-footer">
+                Official Site
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 mb-5">
+        <div class="card">
+            <a href="https://bitcornmuseum.org" target="_blank">
+                <img loading="lazy" src="/images/websites/bitcorn-museum.png" alt="Bitcorn Museum" class="card-img-top" />
+            </a>
+            <div class="card-body">
+                <a href="https://bitcornmuseum.org" class="btn btn-outline-primary pull-right" target="_blank">
+                    <i class="fa fa-map-marker"></i>
+                </a>
+                <h4 class="card-title">
+                    <a href="https://bitcornmuseum.org" target="_blank">
+                        Bitcorn Museum
+                    </a>
+                </h4>
+                <p class="card-text">
+                    Card Preservation Society
+                </p>
+            </div>
+            <div class="card-footer">
+                Official Site
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 mb-5">
+        <div class="card">
+            <a href="http://bitcornbattle.com" target="_blank">
+                <img loading="lazy" src="/images/websites/bitcorn-battle.png" alt="Bitcorn Battle" class="card-img-top" />
+            </a>
+            <div class="card-body">
+                <a href="http://bitcornbattle.com" class="btn btn-outline-primary pull-right" target="_blank">
+                    <i class="fa fa-map-marker"></i>
+                </a>
+                <h4 class="card-title">
+                    <a href="http://bitcornbattle.com" target="_blank">
+                        Bitcorn Battle
+                    </a>
+                </h4>
+                <p class="card-text">
+                    Military-Grade Simulations
+                </p>
+            </div>
+            <div class="card-footer">
+                Community Made
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 mb-5">
+        <div class="card">
+            <a href="https://soundcloud.com/user-224956270" target="_blank">
+                <img loading="lazy" src="/images/websites/bitcorn-uncensored.png" alt="Bitcorn Uncensored" class="card-img-top" />
+            </a>
+            <div class="card-body">
+                <a href="https://soundcloud.com/user-224956270" class="btn btn-outline-primary pull-right" target="_blank">
+                    <i class="fa fa-map-marker"></i>
+                </a>
+                <h4 class="card-title">
+                    <a href="https://soundcloud.com/user-224956270" target="_blank">
+                        Bitcorn Uncensored
+                    </a>
+                </h4>
+                <p class="card-text">
+                    High Bitcorn Fidelity
+                </p>
+            </div>
+            <div class="card-footer">
+                Community Made
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 mb-5">
+        <div class="card">
+            <a href="https://bitcornharvest.com" target="_blank">
+                <img loading="lazy" src="/images/websites/bitcorn-harvest.png" alt="Bitcorn Harvest" class="card-img-top" />
+            </a>
+            <div class="card-body">
+                <a href="https://bitcornharvest.com" class="btn btn-outline-primary pull-right" target="_blank">
+                    <i class="fa fa-map-marker"></i>
+                </a>
+                <h4 class="card-title">
+                    <a href="https://bitcornharvest.com" target="_blank">
+                        Bitcorn Harvest
+                    </a>
+                </h4>
+                <p class="card-text">
+                    Private Bitcorn Consulting
+                </p>
+            </div>
+            <div class="card-footer">
+                Community Made
+            </div>
+        </div>
+    </div>
+</div>
+<div class="text-center my-5">
+    Follow Us on Social Media!
+    <br />
+    <a href="https://t.me/bitcorns" class="btn btn-primary btn-lg" target="_blank">
+        <i aria-hidden="true" class="fa fa-telegram"></i> Telegram
+    </a>
+    <a href="https://twitter.com/bitcorncrops" class="btn btn-info btn-lg" target="_blank">
+        <i aria-hidden="true" class="fa fa-twitter"></i> Twitter
+    </a>
+</div></div>
+        </main>
+        <footer class="text-muted">
+            <div class="container">
+                <p class="float-right d-none d-sm-inline">
+                    <a href="https://plausible.io/bitcorns.com" target="_blank">Analytics</a>
+                </p>
+                <p>
+                    <a href="/cdn-cgi/l/email-protection#89ebe0fdeae6fbe7eafbe6f9fac9eee4e8e0e5a7eae6e4" class="mr-3">Contact</a>
+                    <a href="https://github.com/droplister/bitcorns.com" target="_blank" class="mr-3">Github</a>
+                    <a href="/privacy" class="mr-3">Privacy</a>
+                    <a href="/terms" class="mr-3">Terms</a>
+                    <a href="/api">API</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0c983479dfe841b7aa0943e3e52eb617","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!--ARCHIVE-NOTICE-->
+<div id="arch-bnr" style="position:fixed;top:0;left:0;right:0;z-index:99998;background:#1c1c1c;color:#ffd75e;text-align:center;padding:9px 14px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.3;box-shadow:0 1px 6px rgba(0,0,0,.3)">
+&#128230; <b>Archived snapshot</b> of bitcorns.com (June 2026). The game has been retired &mdash; you can browse, but interactive actions are disabled. <a href="/" style="color:#ffd75e">home</a>
+</div>
+<div id="arch-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.65)">
+  <div style="background:#fff;color:#222;max-width:400px;margin:18vh auto;padding:26px 24px;border-radius:12px;font-family:system-ui,sans-serif;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.4)">
+    <div style="font-size:34px">&#128230;</div>
+    <h3 style="margin:.4em 0">This is an archive</h3>
+    <p style="margin:.4em 0 1.2em;color:#555">bitcorns.com has been archived. This action isn&rsquo;t available &mdash; the live game has been retired. Feel free to keep browsing the snapshot.</p>
+    <button onclick="document.getElementById('arch-modal').style.display='none'" style="background:#1c1c1c;color:#ffd75e;border:0;padding:10px 22px;border-radius:8px;font-size:14px;cursor:pointer">Got it</button>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.body.style.marginTop=(parseInt(getComputedStyle(document.body).marginTop)||0)+44+'px';
+  function notice(e){e.preventDefault();e.stopPropagation();document.getElementById('arch-modal').style.display='block';return false;}
+  document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',notice,true);});
+  // disable obvious action buttons that aren't links
+  document.querySelectorAll('button[type=submit],input[type=submit]').forEach(function(b){b.addEventListener('click',notice,true);});
+});
+</script>
+
+</body>
+</html>

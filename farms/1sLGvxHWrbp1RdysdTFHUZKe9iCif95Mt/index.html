@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer data-domain="bitcorns.com" src="https://plausible.io/js/plausible.js"></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="ycQbGdbnoiBkp4EwdAa8EvWzS4hrzf2rTQ293aqJ">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kamakura Korn" />
+    <meta property="og:url" content="/farms/1sLGvxHWrbp1RdysdTFHUZKe9iCif95Mt" />
+    <meta property="og:image" content="/storage/farms/a6s6rQTtjbbjxchJBEjqzdAZiXsZu3GxcgtT8Q2Y.jpeg" />
+
+    <!-- Title Tags -->
+    <title>Kamakura Korn &ndash; Bitcorn Crops</title>
+    <meta name="description" content="おいしい 玉蜀黍 田ぼ - http://鎌倉市.com">
+
+    <!-- Stylesheets -->
+    <link href="/favicon.ico" rel="icon">
+    <link href="/css/app.css" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="/js/app.js" defer></script>
+
+    <!--
+     /$$       /$$   /$$                                            
+    | $$      |__/  | $$                                            
+    | $$$$$$$  /$$ /$$$$$$    /$$$$$$$  /$$$$$$   /$$$$$$  /$$$$$$$ 
+    | $$__  $$| $$|_  $$_/   /$$_____/ /$$__  $$ /$$__  $$| $$__  $$
+    | $$  \ $$| $$  | $$    | $$      | $$  \ $$| $$  \__/| $$  \ $$
+    | $$  | $$| $$  | $$ /$$| $$      | $$  | $$| $$      | $$  | $$
+    | $$$$$$$/| $$  |  $$$$/|  $$$$$$$|  $$$$$$/| $$      | $$  | $$
+    |_______/ |__/   \___/   \_______/ \______/ |__/      |__/  |__/
+    -->
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="collapse bg-dark" id="navbarHeader">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-8 py-4">
+                            <h4 class="text-white">Bitcorn Crops</h4>
+                            <p class="text-muted">Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate BITCORN. BITCORN cannot be bought, rather, it gets harvested by bitcoin addresses ("farms") proportionate to their share of 100 CROPS. Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</p>
+                        </div>
+                        <div class="col-sm-4 py-4 d-none d-sm-inline">
+                            <h4 class="text-white">Contact</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="https://t.me/bitcorns" class="text-white" target="_blank">Telegram</a></li>
+                                <li><a href="https://twitter.com/bitcorncrops" class="text-white" target="_blank">Twitter</a></li>
+                                <li><a href="/cdn-cgi/l/email-protection#0b69627f686479656879647b784b6c666a626725686466" class="text-white">E-mail</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark navbar-expand bg-dark">
+                <div class="container-fluid d-flex justify-content-between">
+                    <a href="https://bitcorns.com" class="navbar-brand">
+                        &#x1f33d; <span class="d-none d-lg-inline">Bitcorn</span>
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/farms">Farms</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/coops">Coops</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/harvests">Harvests</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/rules">Rules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/cards">Cards</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/tokens">Tokens</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="almanac_dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
+                                <div class="dropdown-menu" aria-labelledby="almanac_dropdown">
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/coops">Coops</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/tokens">Tokens</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/harvests">Harvests</a>
+                                    <a class="dropdown-item" href="/achievements">Achievements</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/rules">Game Rules</a>
+                                    <a class="dropdown-item" href="/cards/create">Submit Card</a>
+                                    <a class="dropdown-item" href="https://medium.com/@BitcornCrops" target="_blank">Bitcorn Blog</a>
+                                    <a class="dropdown-item" href="https://shop.bitcorns.com" target="_blank">Memorabilia</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <form action="/farms" method="GET" class="form-inline my-2 my-lg-0 d-none d-md-inline">
+                        <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search" aria-label="Search">
+                    </form>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="alert alert-success mb-0 border-0 rounded-0" role="alert">
+            <div class="text-center">
+                <i aria-hidden="true" class="fa fa-info-circle"></i> Counterparty NFTs are now available on <a href="/opensea" target="_blank">OpenSea.io</a> thanks to <a href="https://circuitsofvalue.com/?ref=bitcorns" target="_blank">Emblem Vaults</a>.
+            </div>
+        </div>
+        <main role="main">
+                <div class="position-relative">
+    <a href="/farms/1sLGvxHWrbp1RdysdTFHUZKe9iCif95Mt/edit" class="btn btn-sm btn-light btn-absolute">
+        <i class="fa fa-edit"></i> Edit
+    </a>
+    <img loading="lazy" src="/storage/farms/a6s6rQTtjbbjxchJBEjqzdAZiXsZu3GxcgtT8Q2Y.jpeg" alt="Kamakura Korn" width="100%" height="auto" />
+</div>    <div class="content">
+    <div class="container">
+        <div class="row">
+    <div class="col">
+        <div class="card text-center">
+            <div class="card-header">
+                <ul class="nav nav-tabs card-header-tabs" id="farmTab" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="profile-tab" data-toggle="tab" href="#profile" role="tab" aria-controls="profile" aria-selected="true">
+                            Profile
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="history-tab" data-toggle="tab" href="#history" role="tab" aria-controls="history" aria-selected="true">
+                            History
+                        </a>
+                    </li>
+                    <li class="nav-item d-none d-sm-inline">
+                        <a class="nav-link" id="battle-tab" data-toggle="tab" href="#battle" role="tab" aria-controls="battle" aria-selected="true">
+                            Battles
+                        </a>
+                    </li>
+                                            <li class="nav-item">
+                            <a class="nav-link" id="coop-tab" data-toggle="tab" href="#coop" role="tab" aria-controls="coop" aria-selected="true">
+                                Co-Op
+                            </a>
+                        </li>
+                                    </ul>
+            </div>
+            <div class="card-body">
+                <div class="tab-content" id="farmTabContent">
+                    <div class="tab-pane fade show active" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+                        <h5 class="card-title">
+                            Kamakura Korn
+                        </h5>
+                        <p class="card-text">
+                            おいしい 玉蜀黍 田ぼ - http://鎌倉市.com
+                        </p>
+                        <a href="https://xchain.io/address/1sLGvxHWrbp1RdysdTFHUZKe9iCif95Mt" class="btn btn-primary" target="_blank">
+                            <i class="fa fa-search"></i> View Address
+                        </a>
+                    </div>
+                    <div class="tab-pane fade" id="history" role="tabpanel" aria-labelledby="history-tab">
+                        <h5 class="card-title">
+                            Farm Deed #96
+                        </h5>
+                        <p class="card-text">
+                            Kamakura Korn was established Feb 26, 2018 by a CROPS order match.
+                        </p>
+                        <a href="https://xchain.io/block/510937" class="btn btn-primary" target="_blank">
+                            <i class="fa fa-search"></i> View Block
+                        </a>
+                    </div>
+                    <div class="tab-pane fade" id="battle" role="tabpanel" aria-labelledby="battle-tab">
+                        <h5 class="card-title">
+                            Wins: 0 - Losses: 0
+                        </h5>
+                        <p class="card-text">
+                            Battle other farms in Bitcorn Battle!
+                        </p>
+                        <a href="http://bitcornbattle.com/howtobattle" class="btn btn-primary" target="_blank">
+                            <i class="fa fa-search"></i> Learn More
+                        </a>
+                    </div>
+                                            <div class="tab-pane fade" id="coop" role="tabpanel" aria-labelledby="coop-tab">
+                            <h5 class="card-title">
+                                KORO-Chan Valley
+                            </h5>
+                            <p class="card-text">
+                                KORO-Chan&#039;s Angels and Japanese Hyper Multi-creators
+                            </p>
+                            <a href="/coops/koro-chan-valley" class="btn btn-primary">
+                                <i class="fa fa-search"></i> Learn More
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>                <div class="row mt-5">
+        <div class="col">
+            <div class="card text-center">
+                <div class="card-header">
+                    <ul class="nav nav-tabs card-header-tabs" id="cardsTab" role="tablist">
+                        <li class="nav-item">
+                            <a class="nav-link active" id="cards-tab" data-toggle="tab" href="#cards" role="tab" aria-controls="cards" aria-selected="true">Cards <span class="badge badge-dark">28</span></a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card-body pb-0">
+                    <div class="tab-content" id="cardsTabContent">
+                        <div class="tab-pane fade show active" id="cards" role="tabpanel" aria-labelledby="cards-tab">
+                            <div class="progress mt-1 mb-5">
+                                <div class="progress-bar progress-bar-striped bg-warning" role="progressbar" style="width: 8%" aria-valuenow="8" aria-valuemin="0" aria-valuemax="100">8%</div>
+                            </div>
+                            <div class="row text-left">
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/DRYASABONE">
+        <img loading="lazy" src="/storage/tokens/DRYASABONE.png" width="100%" alt="DRYASABONE" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/DRYASABONE" class="text-dark">
+        DRYASABONE
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/DRYASABONE" class="text-dark">
+        DRYASABONE
+    </a>
+</h6>
+<p class="card-text">
+    2
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/BITBEANS">
+        <img loading="lazy" src="/storage/tokens/BITBEANS.png" width="100%" alt="BITBEANS" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/BITBEANS" class="text-dark">
+        BITBEANS
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/BITBEANS" class="text-dark">
+        BITBEANS
+    </a>
+</h6>
+<p class="card-text">
+    25,247
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/CHULAKORNS">
+        <img loading="lazy" src="/storage/tokens/CHULAKORNS.png" width="100%" alt="CHULAKORNS" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/CHULAKORNS" class="text-dark">
+        CHULAKORNS
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CHULAKORNS" class="text-dark">
+        CHULAKORNS
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/SQUASHES">
+        <img loading="lazy" src="/storage/tokens/SQUASHES.png" width="100%" alt="SQUASHES" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/SQUASHES" class="text-dark">
+        SQUASHES
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/SQUASHES" class="text-dark">
+        SQUASHES
+    </a>
+</h6>
+<p class="card-text">
+    2,028
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/CABBAGES">
+        <img loading="lazy" src="/storage/tokens/CABBAGES.png" width="100%" alt="CABBAGES" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/CABBAGES" class="text-dark">
+        CABBAGES
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CABBAGES" class="text-dark">
+        CABBAGES
+    </a>
+</h6>
+<p class="card-text">
+    11
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/HAYMAKER">
+        <img loading="lazy" src="/storage/tokens/HAYMAKER.png" width="100%" alt="HAYMAKER" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/HAYMAKER" class="text-dark">
+        HAYMAKER
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/HAYMAKER" class="text-dark">
+        HAYMAKER
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/HIMAWARI">
+        <img loading="lazy" src="/storage/tokens/HIMAWARI.png" width="100%" alt="HIMAWARI" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/HIMAWARI" class="text-dark">
+        HIMAWARI
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/HIMAWARI" class="text-dark">
+        HIMAWARI
+    </a>
+</h6>
+<p class="card-text">
+    18,333
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/CORNPRAYER">
+        <img loading="lazy" src="/storage/tokens/CORNPRAYER.png" width="100%" alt="CORNPRAYER" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/CORNPRAYER" class="text-dark">
+        CORNPRAYER
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CORNPRAYER" class="text-dark">
+        CORNPRAYER
+    </a>
+</h6>
+<p class="card-text">
+    76
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/NEWBITCORN">
+        <img loading="lazy" src="/storage/tokens/NEWBITCORN.png" width="100%" alt="NEWBITCORN" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/NEWBITCORN" class="text-dark">
+        NEWBITCORN
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/NEWBITCORN" class="text-dark">
+        NEWBITCORN
+    </a>
+</h6>
+<p class="card-text">
+    436,059
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/BITSALTS">
+        <img loading="lazy" src="/storage/tokens/1K9C8uGXM0BPsRpYVlZghZuzcEUpkc9hMCNxTHVy.png" width="100%" alt="BITSALTS" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/BITSALTS" class="text-dark">
+        BITSALTS
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/BITSALTS" class="text-dark">
+        BITSALTS
+    </a>
+</h6>
+<p class="card-text">
+    55,689,324
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/EOSCORN">
+        <img loading="lazy" src="/storage/tokens/eT90Zyyb3pwiqHDejDnBEmnYuTx06uQ9HNmj6yNt.png" width="100%" alt="EOSCORN" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/EOSCORN" class="text-dark">
+        EOSCORN
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/EOSCORN" class="text-dark">
+        EOSCORN
+    </a>
+</h6>
+<p class="card-text">
+    1,813,098,081
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/BITCORNMASH">
+        <img loading="lazy" src="/storage/tokens/BITCORNMASH.gif" width="100%" alt="BITCORNMASH" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/BITCORNMASH" class="text-dark">
+        BITCORNMASH
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/BITCORNMASH" class="text-dark">
+        BITCORNMASH
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/CORNMISSION">
+        <img loading="lazy" src="/storage/tokens/sGfNU6eeT96Y118jVVVxrKC6EZB4PisD45Lobzdg.png" width="100%" alt="CORNMISSION" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/CORNMISSION" class="text-dark">
+        CORNMISSION
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CORNMISSION" class="text-dark">
+        CORNMISSION
+    </a>
+</h6>
+<p class="card-text">
+    3
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/CORNPUTER">
+        <img loading="lazy" src="/storage/tokens/N0j0mpC4Digc6uIUHpaL7dkMKPCdhJKrE4H2NpR3.png" width="100%" alt="CORNPUTER" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/CORNPUTER" class="text-dark">
+        CORNPUTER
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CORNPUTER" class="text-dark">
+        CORNPUTER
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/CORNTUKTUK">
+        <img loading="lazy" src="/storage/tokens/CORNTUKTUK.png" width="100%" alt="CORNTUKTUK" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/CORNTUKTUK" class="text-dark">
+        CORNTUKTUK
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CORNTUKTUK" class="text-dark">
+        CORNTUKTUK
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/CORNVAULT">
+        <img loading="lazy" src="/storage/tokens/JNy2FeEsrRxjVEFyK8XEuTZs9ST79QyWFgGjXToK.png" width="100%" alt="CORNVAULT" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/CORNVAULT" class="text-dark">
+        CORNVAULT
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CORNVAULT" class="text-dark">
+        CORNVAULT
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/CYBERCORN">
+        <img loading="lazy" src="/storage/tokens/b85ngaw7HFxjBGuhVvHGDbLnjJHtUoT3FQVRPcTT.gif" width="100%" alt="CYBERCORN" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/CYBERCORN" class="text-dark">
+        CYBERCORN
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/CYBERCORN" class="text-dark">
+        CYBERCORN
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/DALICORN">
+        <img loading="lazy" src="/storage/tokens/c0LVEuhFYdmdbzuBhGvzx7qpTFYY0LaM8jUH6lXa.png" width="100%" alt="DALICORN" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/DALICORN" class="text-dark">
+        DALICORN
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/DALICORN" class="text-dark">
+        DALICORN
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/DECORNSTRUCT">
+        <img loading="lazy" src="/storage/tokens/MNyh44C7jkA8YTMphCPbe8To7jjPPp5R8WSPljHY.png" width="100%" alt="DECORNSTRUCT" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/DECORNSTRUCT" class="text-dark">
+        DECORNSTRUCT
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/DECORNSTRUCT" class="text-dark">
+        DECORNSTRUCT
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/FARMAUCTION">
+        <img loading="lazy" src="/storage/tokens/ICWnH7EqyATbVt27Q7EII1MzCCMscdKnzXRRWe4U.png" width="100%" alt="FARMAUCTION" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/FARMAUCTION" class="text-dark">
+        FARMAUCTION
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/FARMAUCTION" class="text-dark">
+        FARMAUCTION
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/HOWTOFARM">
+        <img loading="lazy" src="/storage/tokens/nuJH0w9k4A8fgZ2oNBz5lSGL4BSkUMDktAcFtBjv.gif" width="100%" alt="HOWTOFARM" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/HOWTOFARM" class="text-dark">
+        HOWTOFARM
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/HOWTOFARM" class="text-dark">
+        HOWTOFARM
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/MRCORNHEAD">
+        <img loading="lazy" src="/storage/tokens/PDaG9AJa04T8Lty11sRxSb84nbj9bPQbor4UfWfs.gif" width="100%" alt="MRCORNHEAD" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/MRCORNHEAD" class="text-dark">
+        MRCORNHEAD
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/MRCORNHEAD" class="text-dark">
+        MRCORNHEAD
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/NEXGENTUKTUK">
+        <img loading="lazy" src="/storage/tokens/wYqwHX0FLjdM9HtWTBjjfZ6jUupCqG1vdyzCqaGm.png" width="100%" alt="NEXGENTUKTUK" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/NEXGENTUKTUK" class="text-dark">
+        NEXGENTUKTUK
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/NEXGENTUKTUK" class="text-dark">
+        NEXGENTUKTUK
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/SHITCORN">
+        <img loading="lazy" src="/storage/tokens/MEsJ6drdtoH4AqcnZpp6RXltYfN2VdNMtqRWrdvt.png" width="100%" alt="SHITCORN" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/SHITCORN" class="text-dark">
+        SHITCORN
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/SHITCORN" class="text-dark">
+        SHITCORN
+    </a>
+</h6>
+<p class="card-text">
+    1,200,533
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/SRIRACHACORN">
+        <img loading="lazy" src="/storage/tokens/HGYGG1WTOcUl2MJRcEpOAEDqCCdNSdrIpMciCq2M.png" width="100%" alt="SRIRACHACORN" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/SRIRACHACORN" class="text-dark">
+        SRIRACHACORN
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/SRIRACHACORN" class="text-dark">
+        SRIRACHACORN
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/WATERTOWER">
+        <img loading="lazy" src="/storage/tokens/WATERTOWER.gif" width="100%" alt="WATERTOWER" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/WATERTOWER" class="text-dark">
+        WATERTOWER
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/WATERTOWER" class="text-dark">
+        WATERTOWER
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/YUBICORN">
+        <img loading="lazy" src="/storage/tokens/HyL8C3rObvUzf8pk7IZDXH0IpuGDeBol5QzMkWWd.gif" width="100%" alt="YUBICORN" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/YUBICORN" class="text-dark">
+        YUBICORN
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/YUBICORN" class="text-dark">
+        YUBICORN
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                                    <div class="col-6 col-md-4 col-lg-3 mb-5 text-center">
+                                        <a href="/cards/LASTHARVEST">
+        <img loading="lazy" src="/storage/tokens/Bg48gEIfo6HRanTC3E147zyhJOYKnHeatwxUTU41.png" width="100%" alt="LASTHARVEST" class="mb-3" />
+    </a>
+<h5 class="card-title d-none d-md-block">
+    <a href="/cards/LASTHARVEST" class="text-dark">
+        LASTHARVEST
+    </a>
+</h5>
+<h6 class="card-title d-block d-md-none">
+    <a href="/cards/LASTHARVEST" class="text-dark">
+        LASTHARVEST
+    </a>
+</h6>
+<p class="card-text">
+    1
+</p>                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="row mt-5">
+        <div class="col">
+            <div class="card">
+                <div class="card-header">
+                    Art History
+                </div>
+                <div class="card-body">
+                    <div id="carouselExampleControls" class="carousel mb-0 slide" data-ride="carousel" data-interval="false" data-wrap="false">
+                        <div class="carousel-inner">
+                                                            <div class="carousel-item active">
+                                    <a href="/storage/farms/a6s6rQTtjbbjxchJBEjqzdAZiXsZu3GxcgtT8Q2Y.jpeg">
+                                        <img  class="d-block w-100" src="/storage/farms/a6s6rQTtjbbjxchJBEjqzdAZiXsZu3GxcgtT8Q2Y.jpeg" /></a>
+                                    </a>
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h5>Jul 19, 2019</h5>
+                                    </div>
+                                </div>
+                                                                    <div class="carousel-item">
+                                        <a href="/images/default/9.jpg">
+                                            <img loading="lazy" class="d-block w-100" src="/images/default/9.jpg" />
+                                        </a>
+                                        <div class="carousel-caption d-none d-md-block">
+                                            <h5>Feb 26, 2018</h5>
+                                        </div>
+                                    </div>
+                                                                                    </div>
+                        <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="sr-only">Previous</span>
+                        </a>
+                        <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="sr-only">Next</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="row mt-5">
+    <div class="col">
+        <div class="card">
+            <div class="card-header">
+                <ul class="nav nav-tabs card-header-tabs" id="achievementsTabContent" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="unlocked-tab" data-toggle="tab" href="#unlocked" role="tab" aria-controls="unlocked" aria-selected="true">
+                            Unlocked <span class="badge badge-dark">8</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="locked-tab" data-toggle="tab" href="#locked" role="tab" aria-controls="locked" aria-selected="true">
+                            Locked <span class="badge badge-dark">25</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="card-body">
+                <div class="tab-content" id="achievementsTabContent">
+                    <div class="tab-pane fade show active" id="unlocked" role="tabpanel" aria-labelledby="unlocked-tab">
+                        <div class="table-responsive">
+                            <table class="table mb-0 text-left" style="overflow-y: auto; white-space: nowrap;">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Name</th>
+                                        <th scope="col">Description</th>
+                                        <th scope="col">Unlocked</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                                                            <tr>
+                                            <td><a href="/achievements/190">Hey Big Sender</a></td>
+                                            <td>Sent 10,000 BITCORN.</td>
+                                            <td>Dec 10, 2021</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/184">Cornucopia</a></td>
+                                            <td>Over 10,000 BITCORN gotten from means other than harvesting.</td>
+                                            <td>Nov 17, 2021</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/198">Trading Cards</a></td>
+                                            <td>Traded for 10,000 BITCORN on the Counterparty DEX.</td>
+                                            <td>Nov 11, 2021</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/183">Farmers Market</a></td>
+                                            <td>This farm has more corn than they&#039;ve harvested.</td>
+                                            <td>Jul 02, 2020</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/146">Farmers Market</a></td>
+                                            <td>This farm has more corn than they&#039;ve harvested.</td>
+                                            <td>Jul 02, 2020</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/162">Arts &amp; Crafts</a></td>
+                                            <td>1 upload! So creative.</td>
+                                            <td>Jul 19, 2019</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/161">We&#039;re On The Map</a></td>
+                                            <td>Placed a map marker.</td>
+                                            <td>Sep 15, 2018</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/136">Salt of the Earth</a></td>
+                                            <td>A new farm was establshed! And today, the sun shone a little brighter.</td>
+                                            <td>Feb 26, 2018</td>
+                                        </tr>
+                                                                    </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="locked" role="tabpanel" aria-labelledby="locked-tab">
+                        <div class="table-responsive">
+                            <table class="table mb-0 text-left" style="overflow-y: auto; white-space: nowrap;">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Name</th>
+                                        <th scope="col">Description</th>
+                                        <th scope="col">Progress</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                                                            <tr>
+                                            <td><a href="/achievements/179">Achiever of Achievements</a></td>
+                                            <td>Achieved 10+ Achievements. Well done!</td>
+                                            <td>80%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/191">Degen Farming</a></td>
+                                            <td>Sent 100,000 BITCORN.</td>
+                                            <td>49%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/199">Accumulation Phase</a></td>
+                                            <td>Traded for 100,000 BITCORN on the Counterparty DEX.</td>
+                                            <td>49%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/150">Hey Big Sender</a></td>
+                                            <td>Sent 10,000 BITCORN.</td>
+                                            <td>42%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/156">Trading Cards</a></td>
+                                            <td>Traded for 10,000 BITCORN on the Counterparty DEX.</td>
+                                            <td>40%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/135">Achiever of Achievements</a></td>
+                                            <td>Achieved 10+ Achievements. Well done!</td>
+                                            <td>40%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/147">Cornucopia</a></td>
+                                            <td>Over 10,000 BITCORN gotten from means other than harvesting.</td>
+                                            <td>39%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/163">Jean-François Millet</a></td>
+                                            <td>10 uploads! Very artsy.</td>
+                                            <td>10%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/192">Corn Velocity</a></td>
+                                            <td>Sent 1,000,000 BITCORN.</td>
+                                            <td>5%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/200">Market Manipulation</a></td>
+                                            <td>Traded for 1,000,000 BITCORN on the Counterparty DEX.</td>
+                                            <td>5%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/151">Degen Farming</a></td>
+                                            <td>Sent 100,000 BITCORN.</td>
+                                            <td>4%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/157">Accumulation Phase</a></td>
+                                            <td>Traded for 100,000 BITCORN on the Counterparty DEX.</td>
+                                            <td>4%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/148">Corn Floweth Over</a></td>
+                                            <td>Over 100,000 BITCORN gotten from means other than harvesting.</td>
+                                            <td>4%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/164">Andy Warhol</a></td>
+                                            <td>100 uploads! Like a factory over here.</td>
+                                            <td>1%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/152">Corn Velocity</a></td>
+                                            <td>Sent 1,000,000 BITCORN.</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/158">Market Manipulation</a></td>
+                                            <td>Traded for 1,000,000 BITCORN on the Counterparty DEX.</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/210">Battle Legend</a></td>
+                                            <td>Simply a legend. Take a bow!</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/209">Battle Champion</a></td>
+                                            <td>Other farms tremble at the mere mention of your name.</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/207">Battle Tested</a></td>
+                                            <td>I remember my first battle. A win is a win!</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/208">Battle Hardened</a></td>
+                                            <td>Can you feel the momentum building? You could be a champion!</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/185">Corn Floweth Over</a></td>
+                                            <td>Over 100,000 BITCORN gotten from means other than harvesting.</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/174">Battle Hardened</a></td>
+                                            <td>Can you feel the momentum building? You could be a champion!</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/175">Battle Champion</a></td>
+                                            <td>Other farms tremble at the mere mention of your name.</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/176">Battle Legend</a></td>
+                                            <td>Simply a legend. Take a bow!</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td><a href="/achievements/173">Battle Tested</a></td>
+                                            <td>I remember my first battle. A win is a win!</td>
+                                            <td>0%</td>
+                                        </tr>
+                                                                    </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+</div>        </main>
+        <footer class="text-muted">
+            <div class="container">
+                <p class="float-right d-none d-sm-inline">
+                    <a href="https://plausible.io/bitcorns.com" target="_blank">Analytics</a>
+                </p>
+                <p>
+                    <a href="/cdn-cgi/l/email-protection#f3919a87909c819d90819c8380b3949e929a9fdd909c9e" class="mr-3">Contact</a>
+                    <a href="https://github.com/droplister/bitcorns.com" target="_blank" class="mr-3">Github</a>
+                    <a href="/privacy" class="mr-3">Privacy</a>
+                    <a href="/terms" class="mr-3">Terms</a>
+                    <a href="/api">API</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0c983479dfe841b7aa0943e3e52eb617","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!--ARCHIVE-NOTICE-->
+<div id="arch-bnr" style="position:fixed;top:0;left:0;right:0;z-index:99998;background:#1c1c1c;color:#ffd75e;text-align:center;padding:9px 14px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.3;box-shadow:0 1px 6px rgba(0,0,0,.3)">
+&#128230; <b>Archived snapshot</b> of bitcorns.com (June 2026). The game has been retired &mdash; you can browse, but interactive actions are disabled. <a href="/" style="color:#ffd75e">home</a>
+</div>
+<div id="arch-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.65)">
+  <div style="background:#fff;color:#222;max-width:400px;margin:18vh auto;padding:26px 24px;border-radius:12px;font-family:system-ui,sans-serif;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.4)">
+    <div style="font-size:34px">&#128230;</div>
+    <h3 style="margin:.4em 0">This is an archive</h3>
+    <p style="margin:.4em 0 1.2em;color:#555">bitcorns.com has been archived. This action isn&rsquo;t available &mdash; the live game has been retired. Feel free to keep browsing the snapshot.</p>
+    <button onclick="document.getElementById('arch-modal').style.display='none'" style="background:#1c1c1c;color:#ffd75e;border:0;padding:10px 22px;border-radius:8px;font-size:14px;cursor:pointer">Got it</button>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.body.style.marginTop=(parseInt(getComputedStyle(document.body).marginTop)||0)+44+'px';
+  function notice(e){e.preventDefault();e.stopPropagation();document.getElementById('arch-modal').style.display='block';return false;}
+  document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',notice,true);});
+  // disable obvious action buttons that aren't links
+  document.querySelectorAll('button[type=submit],input[type=submit]').forEach(function(b){b.addEventListener('click',notice,true);});
+});
+</script>
+
+</body>
+</html>

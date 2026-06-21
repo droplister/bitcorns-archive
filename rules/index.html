@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer data-domain="bitcorns.com" src="https://plausible.io/js/plausible.js"></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="8CKsUjqVRtgaWEdaSFuDCchGLusQByH2NPwNrTEk">
+
+    <!-- Title Tags -->
+    <title>Game Rules &ndash; Bitcorn Crops</title>
+    <meta name="description" content="How to Play the Bitcorn Crops Game.">
+
+    <!-- Stylesheets -->
+    <link href="/favicon.ico" rel="icon">
+    <link href="/css/app.css" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="/js/app.js" defer></script>
+
+    <!--
+     /$$       /$$   /$$                                            
+    | $$      |__/  | $$                                            
+    | $$$$$$$  /$$ /$$$$$$    /$$$$$$$  /$$$$$$   /$$$$$$  /$$$$$$$ 
+    | $$__  $$| $$|_  $$_/   /$$_____/ /$$__  $$ /$$__  $$| $$__  $$
+    | $$  \ $$| $$  | $$    | $$      | $$  \ $$| $$  \__/| $$  \ $$
+    | $$  | $$| $$  | $$ /$$| $$      | $$  | $$| $$      | $$  | $$
+    | $$$$$$$/| $$  |  $$$$/|  $$$$$$$|  $$$$$$/| $$      | $$  | $$
+    |_______/ |__/   \___/   \_______/ \______/ |__/      |__/  |__/
+    -->
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="collapse bg-dark" id="navbarHeader">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-8 py-4">
+                            <h4 class="text-white">Bitcorn Crops</h4>
+                            <p class="text-muted">Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate BITCORN. BITCORN cannot be bought, rather, it gets harvested by bitcoin addresses ("farms") proportionate to their share of 100 CROPS. Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</p>
+                        </div>
+                        <div class="col-sm-4 py-4 d-none d-sm-inline">
+                            <h4 class="text-white">Contact</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="https://t.me/bitcorns" class="text-white" target="_blank">Telegram</a></li>
+                                <li><a href="https://twitter.com/bitcorncrops" class="text-white" target="_blank">Twitter</a></li>
+                                <li><a href="/cdn-cgi/l/email-protection#e4868d90878b968a87968b9497a48389858d88ca878b89" class="text-white">E-mail</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark navbar-expand bg-dark">
+                <div class="container-fluid d-flex justify-content-between">
+                    <a href="https://bitcorns.com" class="navbar-brand">
+                        &#x1f33d; <span class="d-none d-lg-inline">Bitcorn</span>
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/farms">Farms</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/coops">Coops</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/harvests">Harvests</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/rules">Rules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/cards">Cards</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/tokens">Tokens</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="almanac_dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
+                                <div class="dropdown-menu" aria-labelledby="almanac_dropdown">
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/coops">Coops</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/tokens">Tokens</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/harvests">Harvests</a>
+                                    <a class="dropdown-item" href="/achievements">Achievements</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/rules">Game Rules</a>
+                                    <a class="dropdown-item" href="/cards/create">Submit Card</a>
+                                    <a class="dropdown-item" href="https://medium.com/@BitcornCrops" target="_blank">Bitcorn Blog</a>
+                                    <a class="dropdown-item" href="https://shop.bitcorns.com" target="_blank">Memorabilia</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <form action="/farms" method="GET" class="form-inline my-2 my-lg-0 d-none d-md-inline">
+                        <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search" aria-label="Search">
+                    </form>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="alert alert-success mb-0 border-0 rounded-0" role="alert">
+            <div class="text-center">
+                <i aria-hidden="true" class="fa fa-info-circle"></i> Counterparty NFTs are now available on <a href="/opensea" target="_blank">OpenSea.io</a> thanks to <a href="https://circuitsofvalue.com/?ref=bitcorns" target="_blank">Emblem Vaults</a>.
+            </div>
+        </div>
+        <main role="main">
+            <div class="container">
+    <h1 class="display-4 my-5">
+        Game Rules
+    </h1>
+    <div class="card mb-4">
+        <div class="card-header">
+            Overview
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-sm-4 col-lg-3">
+                    <img loading="lazy" src="/images/tiles/LAMBOGARAGE.png" alt="LAMBOGARAGE" width="100%" />
+                </div>
+                <div class="col-sm-8 col-lg-9">
+                    <p class="card-text">
+                        The object of the <strong>BITCORN CROPS</strong> game is to become the wealthiest player through harvesting and collecting <a href="/tokens/BITCORN">BITCORN</a>. The player who collects the most bitcorn at the end of the game wins. (See: <a href="#winning">Winning</a>.)
+                    </p>
+                    <p class="card-text">
+                        By owning <a href="/tokens/CROPS">CROPS</a>, players establish their Bitcoin addresses as <a href="/farms">farms</a> on Bitcorns.com. With a farm, players can harvest crops for a bitcorn reward. (See: <a href="#harvests">Harvests</a>.)
+                    </p>
+                    <p class="card-text">
+                        Between harvests, players can customize their farm's look, location, and in-game assets, immersing themselves in the <a href="#">Bitcorn world</a>. It's even possible to join forces! (See: <a href="#">Co-Ops</a>.)
+                    </p>
+                    <p class="card-text text-muted">
+                        <em>If you have any questions, please <a href="/cdn-cgi/l/email-protection#e6848f92858994888594899695a6818b878f8ac885898b">contact us</a> or <a href="https://t.me/bitcorns" target="_blank">join our chat room</a>.</em>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card mb-4">
+        <div class="card-header">
+            How to Play
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-sm-4 col-lg-3">
+                    <img loading="lazy" src="/images/tiles/HELIPAD.png" alt="HELIPAD" width="100%" />
+                </div>
+                <div class="col-sm-8 col-lg-9">
+                    <p class="card-text">
+                        <strong>Bitcorns.com</strong> borrows elements of its game play from idle games, like <a href="https://www.hyperhippo.ca/adventure-capitalist" target="_blank">AdVenture Capitalist</a>, board games, like <a href="https://www.hasbro.com/en-us/brands/monopoly" target="_blank">Monopoly</a> and <a href="https://www.ubisoft.com/en-us/game/risk/" target="_blank">Risk</a>, and app games, like <a href="https://www.facebook.com/FarmVille/" target="_blank">Farmville</a>, and combines them on the blockchain using <a href="https://medium.com/@droplister/how-counterparty-xcp-works-a5d81256de5c" target="_blank">Counterparty</a>.
+                    </p>
+                    <p class="card-text">
+                        To play, familiarize yourself with a Counterparty-enabled wallet, like <a href="https://wallet.counterwallet.io/" target="_blank">Counterwallet</a>, that you can use to access the blockchain and store your in-game assets. It's important that the wallet you choose can <a href="https://www.youtube.com/watch?v=Zne720b31Kk" target="_blank">sign messages</a>.
+                    </p>
+                    <p class="card-text">
+                        Since, any Bitcoin address that has a non-zero balance of CROPS is considered a farm, players can establish their farm by purchasing crops <a href="/buy">here</a>. (See: <a href="#">Getting Started</a>.)
+                    </p>
+                    <p class="cart-text"> 
+                        <a href="https://xcpkey.com" class="btn btn-sm btn-outline-primary" target="_blank">
+                            <i class="fa fa-external-link-square"></i>
+                            Counterwallet
+                        </a>
+                        <a href="/buy" class="btn btn-sm btn-outline-primary">
+                            <i class="fa fa-credit-card-alt"></i>
+                            Buy CROPS
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card mb-4">
+        <div class="card-header">
+            Getting Started
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-sm-4 col-lg-3">
+                    <img loading="lazy" src="/images/tiles/YACHTDOCK.png" alt="YACHTDOCK" width="100%" />
+                </div>
+                <div class="col-sm-8 col-lg-9">
+                    <p class="card-text">
+                        It's possible to explore the <a href="#">map</a> and <a href="/farms">visit farms</a> without being a player, but to get "on the board" takes owning CROPS. Crops are *the* access token for the <strong>Bitcorns.com</strong> game and the only way to establish a farm.
+                    </p>
+                    <p class="card-text">
+                        Once established, farms show up on <a href="/farms?sort=newest">this page</a>. Giving your farm a name or uploading farm art is a great way to get started. With the "Edit" button, you can make and save changes by <a href="https://www.youtube.com/watch?v=Zne720b31Kk" target="_blank">signing messages</a> using Counterwallet.
+                    </p>
+                    <p class="card-text">
+                        You can get help learning Counterwallet and how to do message signing by joining our <a href="https://t.me/bitcorns" target="_blank">community chat room</a>. It's also a good place to meet other players and stay up to date on the latest game developments.
+                    </p>
+                    <p class="card-text text-muted">
+                        <em>Additional resources can be found through our <a href="#">FAQ page</a>.</em>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card mb-4">
+        <div class="card-header">
+            World Map
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-sm-4 col-lg-3">
+                    <img loading="lazy" src="/images/world-map.png" alt="World Map" width="100%" />
+                </div>
+                <div class="col-sm-8 col-lg-9">
+                    <p class="card-text">
+                        On <strong>Bitcorns.com</strong>, the <a href="#">World Map</a> acts as the game board. Farms take up an amount of space proportional to the amount of CROPS they have. Once placed, no other farm can be placed in that same location.
+                    </p>
+                    <p class="card-text">
+                        Players have used different strategies for placing their farms. Some make their farm's location related to their name and art, some choose the location they themselves live in, while other's choose exotic destinations.
+                    </p>
+                    <p class="card-text">
+                        Where you place your farm is up to you and we intend to expand the role of the game board in the game as the community grows and the game progresses.
+                    </p>
+                    <p class="cart-text">
+                        <a href="#" class="btn btn-sm btn-outline-primary">
+                            <i class="fa fa-map-marker"></i>
+                            World Map
+                        </a>
+                        <a href="https://t.me/bitcorns" class="btn btn-sm btn-outline-primary" target="_blank">
+                            <i class="fa fa-telegram"></i>
+                            Join Telegram
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a name="harvests"></a>
+    <div class="card mb-4">
+        <div class="card-header">
+            Harvests
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-sm-4 col-lg-3">
+                    <img loading="lazy" src="/images/tokens/BITCORN.png" alt="BITCORN" width="100%" />
+                </div>
+                <div class="col-sm-8 col-lg-9">
+                    <p class="card-text">
+                        <strong>Bitcorn Farms</strong> harvest their CROPS every three months for a BITCORN reward. Over time, harvests will become less bountiful until no more bitcorn can grow. At that time, the game will end.
+                    </p>
+                    <p class="card-text">
+                        Farms receive bitcorn during harvest times proportional to the size of their farm, as measured in crops, and according to the Farmer's Almanac, which forecasts bitcorn yield through January 2022.
+                    </p>
+                    <p class="card-text">
+                        0.00003810 CROPS is the smallest a farm can be and still grow some bitcorn.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a name="coops"></a>
+    <div class="card mb-4">
+        <div class="card-header">
+            Co-Ops
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-sm-4 col-lg-3">
+                    <img loading="lazy" src="/images/tokens/SQUADGOALS.png" alt="SQUADGOALS" width="100%" />
+                </div>
+                <div class="col-sm-8 col-lg-9">
+                    <p class="card-text">
+                        Cooperatives can be created by farmers with more than 0.1 CROPS. Cooperatives allow players to join forces and compete cooperatively for SQUADGOALS rather than the individual prize of BRAGGING.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a name="winning"></a>
+    <div class="card mb-4">
+        <div class="card-header">
+            Winning
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-sm-4 col-lg-3">
+                    <img loading="lazy" src="/images/tokens/BRAGGING.png" alt="BRAGGING" width="100%" />
+                </div>
+                <div class="col-sm-8 col-lg-9">
+                    <p class="card-text">
+                        The <strong>Bitcorns.com</strong> game takes place on the blockchain, over the course of four years, ending in January 2022. On the day of the last harvest, <a href="/tokens/BITCORN">BITCORN</a> balances will be snapshot and the winners announced.
+                    </p>
+                    <p class="card-text">
+                        There are two paths to winning, players can win individually or as part of a <a href="/coops">cooperative</a>. The individual winner is decided based on their bitcorn balance in January 2022. The Co-Op winner is decided based on group balances.
+                    </p>
+                    <p class="card-text">
+                        The individual winner will receive ownership of the <a href="/tokens/BRAGGING">BRAGGING</a> token, literally cryptographic bragging rights. Each player that's a part of the winning cooperative will receive 1 <a href="/tokens/SQUADGOALS">SQUADGOALS</a>.
+                    </p>
+                    <p class="card-text text-muted">
+                        <em>Read the <a href="/harvests">Farmer's Almanac</a> to learn about harvesting.</em>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </main>
+        <footer class="text-muted">
+            <div class="container">
+                <p class="float-right d-none d-sm-inline">
+                    <a href="https://plausible.io/bitcorns.com" target="_blank">Analytics</a>
+                </p>
+                <p>
+                    <a href="/cdn-cgi/l/email-protection#f1939885929e839f92839e8182b1969c90989ddf929e9c" class="mr-3">Contact</a>
+                    <a href="https://github.com/droplister/bitcorns.com" target="_blank" class="mr-3">Github</a>
+                    <a href="/privacy" class="mr-3">Privacy</a>
+                    <a href="/terms" class="mr-3">Terms</a>
+                    <a href="/api">API</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0c983479dfe841b7aa0943e3e52eb617","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!--ARCHIVE-NOTICE-->
+<div id="arch-bnr" style="position:fixed;top:0;left:0;right:0;z-index:99998;background:#1c1c1c;color:#ffd75e;text-align:center;padding:9px 14px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.3;box-shadow:0 1px 6px rgba(0,0,0,.3)">
+&#128230; <b>Archived snapshot</b> of bitcorns.com (June 2026). The game has been retired &mdash; you can browse, but interactive actions are disabled. <a href="/" style="color:#ffd75e">home</a>
+</div>
+<div id="arch-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.65)">
+  <div style="background:#fff;color:#222;max-width:400px;margin:18vh auto;padding:26px 24px;border-radius:12px;font-family:system-ui,sans-serif;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.4)">
+    <div style="font-size:34px">&#128230;</div>
+    <h3 style="margin:.4em 0">This is an archive</h3>
+    <p style="margin:.4em 0 1.2em;color:#555">bitcorns.com has been archived. This action isn&rsquo;t available &mdash; the live game has been retired. Feel free to keep browsing the snapshot.</p>
+    <button onclick="document.getElementById('arch-modal').style.display='none'" style="background:#1c1c1c;color:#ffd75e;border:0;padding:10px 22px;border-radius:8px;font-size:14px;cursor:pointer">Got it</button>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.body.style.marginTop=(parseInt(getComputedStyle(document.body).marginTop)||0)+44+'px';
+  function notice(e){e.preventDefault();e.stopPropagation();document.getElementById('arch-modal').style.display='block';return false;}
+  document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',notice,true);});
+  // disable obvious action buttons that aren't links
+  document.querySelectorAll('button[type=submit],input[type=submit]').forEach(function(b){b.addEventListener('click',notice,true);});
+});
+</script>
+
+</body>
+</html>

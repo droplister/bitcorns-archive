@@ -1,0 +1,1783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer data-domain="bitcorns.com" src="https://plausible.io/js/plausible.js"></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="ZCzPINAawq6zmH4Wyy5pwNRFpRc4K3XmXRERD4Mc">
+
+    <!-- Title Tags -->
+    <title>Open For Business &ndash; Bitcorn Crops</title>
+    <meta name="description" content="">
+
+    <!-- Stylesheets -->
+    <link href="/favicon.ico" rel="icon">
+    <link href="/css/app.css" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="/js/app.js" defer></script>
+
+    <!--
+     /$$       /$$   /$$                                            
+    | $$      |__/  | $$                                            
+    | $$$$$$$  /$$ /$$$$$$    /$$$$$$$  /$$$$$$   /$$$$$$  /$$$$$$$ 
+    | $$__  $$| $$|_  $$_/   /$$_____/ /$$__  $$ /$$__  $$| $$__  $$
+    | $$  \ $$| $$  | $$    | $$      | $$  \ $$| $$  \__/| $$  \ $$
+    | $$  | $$| $$  | $$ /$$| $$      | $$  | $$| $$      | $$  | $$
+    | $$$$$$$/| $$  |  $$$$/|  $$$$$$$|  $$$$$$/| $$      | $$  | $$
+    |_______/ |__/   \___/   \_______/ \______/ |__/      |__/  |__/
+    -->
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="collapse bg-dark" id="navbarHeader">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-8 py-4">
+                            <h4 class="text-white">Bitcorn Crops</h4>
+                            <p class="text-muted">Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate BITCORN. BITCORN cannot be bought, rather, it gets harvested by bitcoin addresses ("farms") proportionate to their share of 100 CROPS. Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</p>
+                        </div>
+                        <div class="col-sm-4 py-4 d-none d-sm-inline">
+                            <h4 class="text-white">Contact</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="https://t.me/bitcorns" class="text-white" target="_blank">Telegram</a></li>
+                                <li><a href="https://twitter.com/bitcorncrops" class="text-white" target="_blank">Twitter</a></li>
+                                <li><a href="/cdn-cgi/l/email-protection#25474c51464a574b46574a5556654248444c490b464a48" class="text-white">E-mail</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark navbar-expand bg-dark">
+                <div class="container-fluid d-flex justify-content-between">
+                    <a href="https://bitcorns.com" class="navbar-brand">
+                        &#x1f33d; <span class="d-none d-lg-inline">Bitcorn</span>
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/farms">Farms</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/coops">Coops</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/harvests">Harvests</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/rules">Rules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/cards">Cards</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/tokens">Tokens</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="almanac_dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
+                                <div class="dropdown-menu" aria-labelledby="almanac_dropdown">
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/coops">Coops</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/tokens">Tokens</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/harvests">Harvests</a>
+                                    <a class="dropdown-item" href="/achievements">Achievements</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/rules">Game Rules</a>
+                                    <a class="dropdown-item" href="/cards/create">Submit Card</a>
+                                    <a class="dropdown-item" href="https://medium.com/@BitcornCrops" target="_blank">Bitcorn Blog</a>
+                                    <a class="dropdown-item" href="https://shop.bitcorns.com" target="_blank">Memorabilia</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <form action="/farms" method="GET" class="form-inline my-2 my-lg-0 d-none d-md-inline">
+                        <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search" aria-label="Search">
+                    </form>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="alert alert-success mb-0 border-0 rounded-0" role="alert">
+            <div class="text-center">
+                <i aria-hidden="true" class="fa fa-info-circle"></i> Counterparty NFTs are now available on <a href="/opensea" target="_blank">OpenSea.io</a> thanks to <a href="https://circuitsofvalue.com/?ref=bitcorns" target="_blank">Emblem Vaults</a>.
+            </div>
+        </div>
+        <main role="main">
+            <div class="container">
+    <a href="/achievements" Class="btn btn-primary float-right mt-3">
+    &laquo; Back
+</a>
+<h1 class="display-4 mt-5">
+    Open For Business
+</h1>
+<p>First trade on the Counterparty DEX!</p>    <div class="row mt-5">
+    <div class="col">
+        <div class="card">
+            <div class="card-header">
+                <ul class="nav nav-tabs card-header-tabs" id="achievementsTab" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="unlocked-tab" data-toggle="tab" href="#unlocked" role="tab" aria-controls="unlocked" aria-selected="true">      
+                            Unlocked <span class="badge badge-dark">225</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="locked-tab" data-toggle="tab" href="#locked" role="tab" aria-controls="locked" aria-selected="true">
+                            Locked <span class="badge badge-dark">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="card-body">
+                <div class="tab-content" id="achievementsTabContent">
+                    <div class="tab-pane fade show active" id="unlocked" role="tabpanel" aria-labelledby="unlocked-tab">
+                        <div class="table-responsive">
+    <table class="table mb-0 text-left" style="overflow-y: auto;white-space: nowrap;">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Points</th>
+                <th scope="col">Achieved</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CROPS">CROPS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 28, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SPACECWARS">SPACECWARS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 02, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BITCORN">BITCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 13, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPUFF">CORNPUFF</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 13, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPUTER">CORNPUTER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 13, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/YUBICORN">YUBICORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 14, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNTITIO">CORNTITIO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 26, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HOMIE">HOMIE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 26, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HAYABUSATWO">HAYABUSATWO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 26, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HYGROMETER">HYGROMETER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 26, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNRUN">CORNRUN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 26, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/DECORNSTRUCT">DECORNSTRUCT</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 26, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNBUDDHA">CORNBUDDHA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/MAYAICO">MAYAICO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNBOSS">CORNBOSS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CABBAGES">CABBAGES</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNKITTIES">CORNKITTIES</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HIMAWARI">HIMAWARI</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CYBERCORN">CYBERCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDRONES">CORNDRONES</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HAYMAKER">HAYMAKER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HARVESTTIME">HARVESTTIME</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNFITI">CORNFITI</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/POPCORNWAVE">POPCORNWAVE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDAPP">CORNDAPP</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BITBEANS">BITBEANS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SQUASHES">SQUASHES</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/FARMGIRL">FARMGIRL</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BITBROTHER">BITBROTHER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNTUKTUK">CORNTUKTUK</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/MARICORNROE">MARICORNROE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 27, 2019</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BATTLECORN">BATTLECORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 02, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SKULLCORN">SKULLCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 02, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNROE">CORNROE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 02, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNBEERS">CORNBEERS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 02, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/YACHTDOCK">YACHTDOCK</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 02, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNANSECOND">CORNANSECOND</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 02, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNATELLO">CORNATELLO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 08, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/LEOCORNO">LEOCORNO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 08, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/RAPHARMEL">RAPHARMEL</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 08, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/MAIZELANGELO">MAIZELANGELO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 08, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BIRTHOFCORN">BIRTHOFCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 19, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/ZUCCHINIS">ZUCCHINIS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 21, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/PLENTYOCORN">PLENTYOCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 02, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/MOVIECORN">MOVIECORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 04, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNSIGNALS">CORNSIGNALS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNFETTI">CORNFETTI</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNYODA">CORNYODA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNMISSION">CORNMISSION</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 11, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNCENTRIC">CORNCENTRIC</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 30, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNTRIDGE">CORNTRIDGE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 01, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/EXCALICORN">EXCALICORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNYEEZUS">CORNYEEZUS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HELIPAD">HELIPAD</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNWALLIS">CORNWALLIS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BENCHQUALITY">BENCHQUALITY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNATOMO">CORNATOMO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CIRCLEOFCORN">CIRCLEOFCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 09, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HARDCORN">HARDCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 17, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/NEWBITCORN">NEWBITCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 04, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNAVIRUS">CORNAVIRUS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 04, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPLANET">CORNPLANET</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 06, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SELFCORN">SELFCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 08, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNLENNON">CORNLENNON</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 30, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BITCORNWHALE">BITCORNWHALE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 03, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/RARECORN">RARECORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 03, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/VAPORCORN">VAPORCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 04, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNFIFTYONE">CORNFIFTYONE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 05, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/TREECORN">TREECORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 07, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CARN">CARN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 13, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/ICPNINJA">ICPNINJA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 20, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPOOL">CORNPOOL</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 15, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNSNACK">CORNSNACK</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 20, 2020</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/STATEOFMIND">STATEOFMIND</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 05, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPARTY">CORNPARTY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 17, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BCASHCORN">BCASHCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 20, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNCROSSING">CORNCROSSING</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 21, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNSURF">CORNSURF</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 21, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/LEGOBITCORN">LEGOBITCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 21, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNLIFE">CORNLIFE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 22, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/PIGCORN">PIGCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 23, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNHOLIO">CORNHOLIO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/QCSHOR">QCSHOR</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 03, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/QCLOVGROVER">QCLOVGROVER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 03, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/QCDEUTSCH">QCDEUTSCH</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 03, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SRIRACHACORN">SRIRACHACORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 04, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/DEACORN">DEACORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 04, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/FARMROAD">FARMROAD</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 04, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/DEEPCORN">DEEPCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 04, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNCOMBINE">CORNCOMBINE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 04, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SHUKIRA">SHUKIRA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 09, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNZILLA">CORNZILLA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 10, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/FARMHAND">FARMHAND</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 10, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/WATERTOWER">WATERTOWER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 13, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BILLYMAIZE">BILLYMAIZE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 13, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/LORDOFCORN">LORDOFCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNLEGEND">CORNLEGEND</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/DWARFCORNS">DWARFCORNS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 11, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SOLITAIREART">SOLITAIREART</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jun 25, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/QRCORN">QRCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Aug 18, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNTMPORARY">CORNTMPORARY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Aug 18, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CHULAKORNS">CHULAKORNS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Aug 26, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPRAYER">CORNPRAYER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Aug 29, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/FARMCAT">FARMCAT</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Aug 31, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDRAGON">CORNDRAGON</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 01, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/ELTONCORN">ELTONCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPC">CORNPC</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 16, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/WARMAIDEN">WARMAIDEN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 17, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BINARYCORN">BINARYCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 19, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDOGS">CORNDOGS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 22, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDLES">CORNDLES</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 24, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/RDYPLYRCORN">RDYPLYRCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 25, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CROPR">CROPR</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 25, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/EARLYCORNING">EARLYCORNING</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 25, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HULKORN">HULKORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 29, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/DENTCORN">DENTCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 01, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPEDIA">CORNPEDIA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNSPIRACY">CORNSPIRACY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORRNUPT">CORRNUPT</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 03, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDRIVER">CORNDRIVER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 03, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/WATERCORN">WATERCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 04, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNSPY">CORNSPY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 04, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/XPLOTIONCORN">XPLOTIONCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 05, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/THEOS">THEOS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 05, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/RAREALPACA">RAREALPACA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 08, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/MINECORN">MINECORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 08, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/TOPDRESSING">TOPDRESSING</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 11, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/MEGACORN">MEGACORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 11, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CLOLVIB">CLOLVIB</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 12, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/POPKERN">POPKERN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 18, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/GOLDENGOAT">GOLDENGOAT</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 19, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNYDLUFFY">CORNYDLUFFY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 19, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SWALLOWCORN">SWALLOWCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 20, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNGEISHA">CORNGEISHA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 22, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/EVILWITCH">EVILWITCH</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 24, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/FARMFEUDS">FARMFEUDS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNTATTOO">CORNTATTOO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CLAYCORN">CLAYCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/WATCORN">WATCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/COSMICORN">COSMICORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDISPNSER">CORNDISPNSER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 09, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/FARMRAT">FARMRAT</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 11, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CANDYBITCORN">CANDYBITCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 11, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SPACECORN">SPACECORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 14, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNARTIST">CORNARTIST</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 14, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDINSKY">CORNDINSKY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 16, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNROOT">CORNROOT</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 17, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/DRYASABONE">DRYASABONE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 20, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/PENPENPOPCOR">PENPENPOPCOR</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 23, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNMOON">CORNMOON</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 30, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNESAN">CORNESAN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNYHAWK">CORNYHAWK</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 02, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BITCORNBILL">BITCORNBILL</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 03, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/THECORNKISS">THECORNKISS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 17, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/DALICORN">DALICORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 28, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/GREATCORNSBY">GREATCORNSBY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 30, 2021</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/JUDGECORN">JUDGECORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 01, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNOLOGY">CORNOLOGY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 01, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/WATERCORNTWO">WATERCORNTWO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 01, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNFIGURE">CORNFIGURE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 01, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNONOFF">CORNONOFF</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 01, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/MODERNCORN">MODERNCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 02, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNROOM">CORNROOM</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 04, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNLADY">CORNLADY</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 25, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CHITCORN">CHITCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 26, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BTCHVN">BTCHVN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 28, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNWAR">CORNWAR</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 05, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/KETCHUPMAKER">KETCHUPMAKER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 05, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNGOAL">CORNGOAL</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 05, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNBONG">CORNBONG</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 07, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/ELIZABETHII">ELIZABETHII</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 12, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNOBYL">CORNOBYL</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 11, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/JOKERN">JOKERN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Mar 29, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/KORA">KORA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 10, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/XILONEN">XILONEN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 12, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDOBE">CORNDOBE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 12, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNBASQ">CORNBASQ</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 12, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNFUSED">CORNFUSED</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Apr 22, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNKONG">CORNKONG</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 01, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNSURVIVAL">CORNSURVIVAL</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 27, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/FARMREST">FARMREST</a>
+                    </td>
+                    <td>1</td>
+                                            <td>May 27, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CANNEDCORN">CANNEDCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 01, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/RAINICORN">RAINICORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 05, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNCIRCLE">CORNCIRCLE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 08, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BITCORNMASH">BITCORNMASH</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 19, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNFUTURES">CORNFUTURES</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/PEPEXARCORNE">PEPEXARCORNE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jul 30, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNMODERN">CORNMODERN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Aug 03, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SHUTTLECOB">SHUTTLECOB</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Aug 04, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/UNIBITCORN">UNIBITCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Aug 04, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNMUSK">CORNMUSK</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Aug 04, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/MAIZEGOD">MAIZEGOD</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 03, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/KORNCORN">KORNCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 16, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CUBISTCORN">CUBISTCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Sep 16, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/FARMERSLAMBO">FARMERSLAMBO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Oct 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNMIRROR">CORNMIRROR</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Nov 13, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNMARINE">CORNMARINE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 03, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNADO">CORNADO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 08, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/SQUASHED">SQUASHED</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 09, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNKEEPER">CORNKEEPER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 23, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPREDATOR">CORNPREDATOR</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 23, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/ROBINCORND">ROBINCORND</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HORSETRADER">HORSETRADER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/RETROFARMER">RETROFARMER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/ROBOCORNTWO">ROBOCORNTWO</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CROPCIRCLES">CROPCIRCLES</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/LORDCORN">LORDCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNCYRUS">CORNCYRUS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNMASTER">CORNMASTER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/MIACORNLIFA">MIACORNLIFA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BATCORN">BATCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNHUB">CORNHUB</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/LILYCORN">LILYCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/ETHYLDRONE">ETHYLDRONE</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 24, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNQUEENS">CORNQUEENS</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 30, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CENTEOTL">CENTEOTL</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Dec 30, 2022</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/FARMSPIDER">FARMSPIDER</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 05, 2023</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNPATRA">CORNPATRA</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 07, 2023</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BULLRUNCORN">BULLRUNCORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 07, 2023</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/HARVESTMOON">HARVESTMOON</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 10, 2023</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNDRILL">CORNDRILL</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 14, 2023</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNVAULT">CORNVAULT</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 21, 2023</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/OMICORN">OMICORN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 30, 2023</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/BETYOURFARM">BETYOURFARM</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Jan 30, 2023</td>
+                                    </tr>
+                            <tr>
+                    <td>
+                        <a href="/tokens/CORNAN">CORNAN</a>
+                    </td>
+                    <td>1</td>
+                                            <td>Feb 01, 2023</td>
+                                    </tr>
+                    </tbody>
+    </table>
+</div>                    </div>
+                    <div class="tab-pane fade" id="locked" role="tabpanel" aria-labelledby="locked-tab">
+                        <div class="table-responsive">
+    <table class="table mb-0 text-left" style="overflow-y: auto;white-space: nowrap;">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Points</th>
+                <th scope="col">Progress</th>
+            </tr>
+        </thead>
+        <tbody>
+                    </tbody>
+    </table>
+</div>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div></div>
+        </main>
+        <footer class="text-muted">
+            <div class="container">
+                <p class="float-right d-none d-sm-inline">
+                    <a href="https://plausible.io/bitcorns.com" target="_blank">Analytics</a>
+                </p>
+                <p>
+                    <a href="/cdn-cgi/l/email-protection#52303b26313d203c31203d222112353f333b3e7c313d3f" class="mr-3">Contact</a>
+                    <a href="https://github.com/droplister/bitcorns.com" target="_blank" class="mr-3">Github</a>
+                    <a href="/privacy" class="mr-3">Privacy</a>
+                    <a href="/terms" class="mr-3">Terms</a>
+                    <a href="/api">API</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0c983479dfe841b7aa0943e3e52eb617","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!--ARCHIVE-NOTICE-->
+<div id="arch-bnr" style="position:fixed;top:0;left:0;right:0;z-index:99998;background:#1c1c1c;color:#ffd75e;text-align:center;padding:9px 14px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.3;box-shadow:0 1px 6px rgba(0,0,0,.3)">
+&#128230; <b>Archived snapshot</b> of bitcorns.com (June 2026). The game has been retired &mdash; you can browse, but interactive actions are disabled. <a href="/" style="color:#ffd75e">home</a>
+</div>
+<div id="arch-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.65)">
+  <div style="background:#fff;color:#222;max-width:400px;margin:18vh auto;padding:26px 24px;border-radius:12px;font-family:system-ui,sans-serif;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.4)">
+    <div style="font-size:34px">&#128230;</div>
+    <h3 style="margin:.4em 0">This is an archive</h3>
+    <p style="margin:.4em 0 1.2em;color:#555">bitcorns.com has been archived. This action isn&rsquo;t available &mdash; the live game has been retired. Feel free to keep browsing the snapshot.</p>
+    <button onclick="document.getElementById('arch-modal').style.display='none'" style="background:#1c1c1c;color:#ffd75e;border:0;padding:10px 22px;border-radius:8px;font-size:14px;cursor:pointer">Got it</button>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.body.style.marginTop=(parseInt(getComputedStyle(document.body).marginTop)||0)+44+'px';
+  function notice(e){e.preventDefault();e.stopPropagation();document.getElementById('arch-modal').style.display='block';return false;}
+  document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',notice,true);});
+  // disable obvious action buttons that aren't links
+  document.querySelectorAll('button[type=submit],input[type=submit]').forEach(function(b){b.addEventListener('click',notice,true);});
+});
+</script>
+
+</body>
+</html>
