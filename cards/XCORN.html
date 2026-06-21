@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer data-domain="bitcorns.com" src="https://plausible.io/js/plausible.js"></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="YQfdImqqFte6zlOSKrdpQ7Rrk4giUQSrq3rd1Ems">
+
+    <!-- Title Tags -->
+    <title>XCORN &ndash; Bitcorn Crops</title>
+    <meta name="description" content="">
+
+    <!-- Stylesheets -->
+    <link href="/favicon.ico" rel="icon">
+    <link href="/css/app.css" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="/js/app.js" defer></script>
+
+    <!--
+     /$$       /$$   /$$                                            
+    | $$      |__/  | $$                                            
+    | $$$$$$$  /$$ /$$$$$$    /$$$$$$$  /$$$$$$   /$$$$$$  /$$$$$$$ 
+    | $$__  $$| $$|_  $$_/   /$$_____/ /$$__  $$ /$$__  $$| $$__  $$
+    | $$  \ $$| $$  | $$    | $$      | $$  \ $$| $$  \__/| $$  \ $$
+    | $$  | $$| $$  | $$ /$$| $$      | $$  | $$| $$      | $$  | $$
+    | $$$$$$$/| $$  |  $$$$/|  $$$$$$$|  $$$$$$/| $$      | $$  | $$
+    |_______/ |__/   \___/   \_______/ \______/ |__/      |__/  |__/
+    -->
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="collapse bg-dark" id="navbarHeader">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-8 py-4">
+                            <h4 class="text-white">Bitcorn Crops</h4>
+                            <p class="text-muted">Bitcorns is an idle game of accumulation, similar to AdVenture Capitalist, where the only objective is to accumulate BITCORN. BITCORN cannot be bought, rather, it gets harvested by bitcoin addresses ("farms") proportionate to their share of 100 CROPS. Deceptively simple, accumulating BITCORN takes an amount of CROPS most people do not possess.</p>
+                        </div>
+                        <div class="col-sm-4 py-4 d-none d-sm-inline">
+                            <h4 class="text-white">Contact</h4>
+                            <ul class="list-unstyled">
+                                <li><a href="https://t.me/bitcorns" class="text-white" target="_blank">Telegram</a></li>
+                                <li><a href="https://twitter.com/bitcorncrops" class="text-white" target="_blank">Twitter</a></li>
+                                <li><a href="/cdn-cgi/l/email-protection#87e5eef3e4e8f5e9e4f5e8f7f4c7e0eae6eeeba9e4e8ea" class="text-white">E-mail</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar navbar-dark navbar-expand bg-dark">
+                <div class="container-fluid d-flex justify-content-between">
+                    <a href="/" class="navbar-brand">
+                        &#x1f33d; <span class="d-none d-lg-inline">Bitcorn</span>
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/farms">Farms</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/coops">Coops</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/harvests">Harvests</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/rules">Rules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/cards">Cards</a>
+                            </li>
+                            <li class="nav-item d-none d-sm-inline">
+                                <a class="nav-link" href="/tokens">Tokens</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="almanac_dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
+                                <div class="dropdown-menu" aria-labelledby="almanac_dropdown">
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/coops">Coops</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/tokens">Tokens</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/harvests">Harvests</a>
+                                    <a class="dropdown-item" href="/achievements">Achievements</a>
+                                    <a class="dropdown-item d-inline-block d-sm-none" href="/rules">Game Rules</a>
+                                    <a class="dropdown-item" href="/cards/create">Submit Card</a>
+                                    <a class="dropdown-item" href="https://medium.com/@BitcornCrops" target="_blank">Bitcorn Blog</a>
+                                    <a class="dropdown-item" href="https://shop.bitcorns.com" target="_blank">Memorabilia</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <form action="/farms" method="GET" class="form-inline my-2 my-lg-0 d-none d-md-inline">
+                        <input class="form-control mr-sm-2" name="q" type="search" placeholder="Search" aria-label="Search">
+                    </form>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <div class="alert alert-success mb-0 border-0 rounded-0" role="alert">
+            <div class="text-center">
+                <i aria-hidden="true" class="fa fa-info-circle"></i> Counterparty NFTs are now available on <a href="/opensea" target="_blank">OpenSea.io</a> thanks to <a href="https://circuitsofvalue.com/?ref=bitcorns" target="_blank">Emblem Vaults</a>.
+            </div>
+        </div>
+        <main role="main">
+            <div class="container">
+    <div class="row mt-5">
+    <div class="col-md-4 mb-5 text-center">
+        <div class="modal fade" id="imageModal" tabindex="-1" role="dialog" aria-labelledby="imageModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content border-0 text-center" style="background: transparent;">
+            <div class="modal-body">
+                                    <img loading="lazy" src="/storage/tokens/yYAG1rOlqYKM94XjcO6jketJG94vxv1w6y1RHjp4.png" alt="XCORN" width="100%" />
+                            </div>
+        </div>
+    </div>
+</div>        <img loading="lazy" src="/storage/tokens/yYAG1rOlqYKM94XjcO6jketJG94vxv1w6y1RHjp4.png" alt="XCORN" width="100%" style="max-width: 375px; cursor: pointer;" role="button" data-toggle="modal" data-target="#imageModal" />
+                    <div class="modal fade" id="imageModalLarge" tabindex="-1" role="dialog" aria-labelledby="imageModalLargeLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content border-0 text-center" style="background: transparent;">
+            <div class="modal-body">
+                                    <img loading="lazy" src="/storage/tokens/cf0i9R2PdWET0sTg1dUFsNRf6kCBdQroegFC1jHD.png" alt="XCORN" width="100%" style="max-width: 750px" />
+                            </div>
+        </div>
+    </div>
+</div>            <div class="mt-3 text-center">
+                <img loading="lazy" src="/images/3d-glasses.png" alt="Dan's Vision" width="200" role="button" data-toggle="modal" data-target="#imageModalLarge" style="cursor: pointer" />
+            </div>
+            </div>
+    <div class="col-md-8">
+        <h1 class="display-4">
+    XCORN
+</h1>
+<p class="text-muted">
+    Issued: Jul 9, 2019
+    <span class="d-none d-sm-inline">
+    &nbsp;&nbsp;&nbsp;
+    Last Traded: N/A
+    </span>
+</p>        <div class="card my-4">
+            <div class="card-header">
+                Harvest #15 / Card #271
+            </div>
+            <div class="card-body">
+                <p class="card-text">THE END IS NIGH!</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="card mb-5">
+                    <div class="card-header">
+                        Last Price
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">
+                                                            <a href="https://digirare.com/cards/XCORN" target="_blank">No Trades</a>
+                                                    </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="card mb-5">
+                    <div class="card-header">
+                        Issuance
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">69,419</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    <h2 class="display-4 mb-5">
+        Card Owners
+    </h2>
+    <div class="card mb-5">
+        <div class="card-header">
+            Bitcorn Farms
+            <span class="badge badge-dark">
+                18
+            </span>
+        </div>
+        <div class="table-responsive">
+            <table class="table mb-0">
+                <thead>
+                    <tr>
+                        <th scope="col" style="width: 40px">#</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Coop</th>
+                        <th scope="col">Balance</th>
+                        <th scope="col">Percent</th>
+                    </tr>
+                </thead>
+                <tbody>
+                                        <tr>
+                        <th scope="row">1.</th>
+                        <td>
+                                                            <small><i class="fa fa-paint-brush text-success" title="Card Owner"></i></small>
+                                                        <a href="/farms/1691c3ZYSNmJc3PJGnkex5fnFdsw34LH57">Farm Titicaca</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>18</td>
+                        <td>0.03%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">2.</th>
+                        <td>
+                                                        <a href="/farms/1KvVNENHPdF576U8KCwLHErRPBnFxSpYgj">MOONBRUNCH</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>2</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">3.</th>
+                        <td>
+                                                        <a href="/farms/1DLyyj4LonwkngVKFuj2yXMHhPAYsNyJH8">Bay Area Farms</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">4.</th>
+                        <td>
+                                                        <a href="/farms/12E1CKZTj3ahcuRUoBJbyJeBPmSzX5vetH">Sweet Corn Syndicate</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">5.</th>
+                        <td>
+                                                        <a href="/farms/16xG9NoSKAbMhbAgnwhMv2iDx8RY9cf87X">Taky Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/taky-farm">Taky Farm</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">6.</th>
+                        <td>
+                                                        <a href="/farms/bc1qyerd3j7xnpnn4zud7ud2ks4khvrkzwr70wlqmv">Bitcorn Farm #647</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">7.</th>
+                        <td>
+                                                        <a href="/farms/1H5XFFX1EUS38DSZRxqEK2hPzMJKcuoFzW">Corn Islands</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">8.</th>
+                        <td>
+                                                        <a href="/farms/1BH9sBVQ645gx2D3pfkc95SSvvEXpFhw2N">The shelter</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">9.</th>
+                        <td>
+                                                        <a href="/farms/19aWjuKqUAyLfGjTFwjNF2QDBuJt58wRMj">Bitcorn Farm #485</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">10.</th>
+                        <td>
+                                                        <a href="/farms/1DCNREVNE9937VWk52RwzrydGNSUQzGcTh">Eggplant Casino</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">11.</th>
+                        <td>
+                                                        <a href="/farms/1HtoSWS3QQqBqJRuK4VAhYKgGoyuoQhGwY">BitCrunchy&#039;s Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">12.</th>
+                        <td>
+                                                        <a href="/farms/16aZDCvD6w1x25qYNWDrXLUswEXiUU9ttr">Ant Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">13.</th>
+                        <td>
+                                                        <a href="/farms/1BfbEGGtu5hvFBdTuYPtgVMvHboZHtdJ7Y">Night Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/magic-internet-corn-alliance">Magic Internet Corn Alliance</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">14.</th>
+                        <td>
+                                                        <a href="/farms/19QWXpMXeLkoEKEJv2xo9rn8wkPCyxACSX">Genesis Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/hodl-gang">HODL GANG</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">15.</th>
+                        <td>
+                                                        <a href="/farms/17TkmnxyBmtGBRgiQ4Y8Wa8HYYz6WWUtLj">Bitnakorn</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">16.</th>
+                        <td>
+                                                        <a href="/farms/1KacrYMuQW5eqLbrYUotQ1mdsVpxin6hC9">Na, field of dreams is tight</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/panic-at-the-disco">Panic At The Disco</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">17.</th>
+                        <td>
+                                                        <a href="/farms/1FRxFpP9XoRsvZFVqGtt4fjjgKe1h5tbAh">Abstract Farm</a>
+                        </td>
+                        <td>
+                                                            <a href="/coops/corn-tang-clan">CORN TANG CLAN</a>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                        <tr>
+                        <th scope="row">18.</th>
+                        <td>
+                                                        <a href="/farms/1BitcornCropsMuseumAddressy149ZDr">Bitcorn Crops Museum</a>
+                        </td>
+                        <td>
+                                                    </td>
+                        <td>1</td>
+                        <td>0.00%</td>
+                    </tr>
+                                    </tbody>
+            </table>
+        </div>
+    </div>
+<h2 class="display-4 mb-5">
+        Noteworthy
+    </h2>
+    <div class="row">
+        <div class="col-12 col-md-6 mb-5">
+            <div class="card">
+    <div class="card-header">
+        Top Farm
+    </div>
+    <a href="/farms/1691c3ZYSNmJc3PJGnkex5fnFdsw34LH57">
+        <img loading="lazy" src="/storage/farms/BnuCM060WbCdQ8WpFadUfaUHcUH9xhVHw5NuY1lG.jpg" alt="Farm Titicaca" class="w-100 border-bottom">
+    </a>
+    <div class="card-body">
+        <a href="/farms/1691c3ZYSNmJc3PJGnkex5fnFdsw34LH57" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/farms/1691c3ZYSNmJc3PJGnkex5fnFdsw34LH57">
+                Farm Titicaca
+            </a>
+        </h4>
+        <p class="card-text">
+            XCORN: 18
+        </p>
+    </div>
+</div>        </div>
+        <div class="col-12 col-md-6 mb-5">
+            <div class="card">
+    <div class="card-header">
+        Top Coop
+    </div>
+    <a href="/coops/magic-internet-corn-alliance">
+        <img loading="lazy" src="/images/default/coops/4.jpg" alt="Magic Internet Corn Alliance" class="w-100 border-bottom">
+    </a>
+    <div class="card-body">
+        <a href="/coops/magic-internet-corn-alliance" class="btn btn-outline-primary pull-right">
+            <i class="fa fa-map-marker"></i>
+        </a>
+        <h4 class="card-title">
+            <a href="/coops/magic-internet-corn-alliance">
+                Magic Internet Corn Alliance
+            </a>
+        </h4>
+        <p class="card-text">
+            XCORN: 5
+        </p>
+    </div>
+</div>        </div>
+    </div>
+<h2 class="display-4 mb-5">
+        Achievements
+    </h2>
+    <div class="row">
+        <div class="col">
+            <div class="card">
+                <div class="card-header">
+                    <ul class="nav nav-tabs card-header-tabs" id="achievementsTabContent" role="tablist">
+                        <li class="nav-item">
+                            <a class="nav-link active" id="unlocked-tab" data-toggle="tab" href="#unlocked" role="tab" aria-controls="unlocked" aria-selected="true">
+                                Unlocked <span class="badge badge-dark">4</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" id="locked-tab" data-toggle="tab" href="#locked" role="tab" aria-controls="locked" aria-selected="true">
+                                Locked <span class="badge badge-dark">5</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card-body">
+                    <div class="tab-content" id="achievementsTabContent">
+                        <div class="tab-pane fade show active" id="unlocked" role="tabpanel" aria-labelledby="unlocked-tab">
+                            <div class="table-responsive">
+                                <table class="table mb-0 text-left">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Name</th>
+                                            <th scope="col">Description</th>
+                                            <th scope="col">Unlocked</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                                                                    <tr>
+                                                <td><a href="/achievements/204">A Token&#039;s Dozen</a></td>
+                                                <td>More than a few, less than a lot, keep going!</td>
+                                                <td>Nov 02, 2021</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td><a href="/achievements/180">Pony Express</a></td>
+                                                <td>My, my how this network has grown.</td>
+                                                <td>Nov 02, 2021</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td><a href="/achievements/203">My First Hodler</a></td>
+                                                <td>You got your first hodler, worth framing this one!</td>
+                                                <td>Oct 31, 2021</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td><a href="/achievements/178">You Got Mail</a></td>
+                                                <td>First send on the Bitcoin blockchain.</td>
+                                                <td>Oct 31, 2021</td>
+                                            </tr>
+                                                                            </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="locked" role="tabpanel" aria-labelledby="locked-tab">
+                            <div class="table-responsive">
+                                <table class="table mb-0 text-left">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Name</th>
+                                            <th scope="col">Description</th>
+                                            <th scope="col">Progress</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                                                                    <tr>
+                                                <td><a href="/achievements/179">Achiever of Achievements</a></td>
+                                                <td>Achieved 10+ Achievements. Well done!</td>
+                                                <td>40%</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td><a href="/achievements/181">Going Postal</a></td>
+                                                <td>Look out! This card&#039;s gone postal!</td>
+                                                <td>37%</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td><a href="/achievements/205">300</a></td>
+                                                <td>THIS! IS! BITCORN!</td>
+                                                <td>7%</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td><a href="/achievements/182">High Speed Internet</a></td>
+                                                <td>You say SPAM. I say blockchain use-case.</td>
+                                                <td>4%</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td><a href="/achievements/206">Popularity Contest</a></td>
+                                                <td>1000 addresses own/have owned this card!</td>
+                                                <td>2%</td>
+                                            </tr>
+                                                                            </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </main>
+        <footer class="text-muted">
+            <div class="container">
+                <p class="float-right d-none d-sm-inline">
+                    <a href="https://plausible.io/bitcorns.com" target="_blank">Analytics</a>
+                </p>
+                <p>
+                    <a href="/cdn-cgi/l/email-protection#b5d7dcc1d6dac7dbd6c7dac5c6f5d2d8d4dcd99bd6dad8" class="mr-3">Contact</a>
+                    <a href="https://github.com/droplister/bitcorns.com" target="_blank" class="mr-3">Github</a>
+                    <a href="/privacy" class="mr-3">Privacy</a>
+                    <a href="/terms" class="mr-3">Terms</a>
+                    <a href="/api">API</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0c983479dfe841b7aa0943e3e52eb617","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!--ARCHIVE-NOTICE-->
+<div id="arch-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.65)">
+  <div style="background:#fff;color:#222;max-width:400px;margin:18vh auto;padding:26px 24px;border-radius:12px;font-family:system-ui,sans-serif;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.4)">
+    <div style="font-size:34px">&#128230;</div><h3 style="margin:.4em 0">This is an archive</h3>
+    <p style="margin:.4em 0 1.2em;color:#555">bitcorns.com has been archived &mdash; the live game is retired, so this action isn&rsquo;t available. Keep browsing the snapshot.</p>
+    <button onclick="document.getElementById('arch-modal').style.display='none'" style="background:#1c1c1c;color:#ffd75e;border:0;padding:10px 22px;border-radius:8px;font-size:14px;cursor:pointer">Got it</button>
+  </div></div>
+<script>document.addEventListener('DOMContentLoaded',function(){function n(e){e.preventDefault();e.stopPropagation();document.getElementById('arch-modal').style.display='block';return false;}document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',n,true);});document.querySelectorAll('button[type=submit],input[type=submit]').forEach(function(b){b.addEventListener('click',n,true);});});</script>
+
+</body>
+</html>
